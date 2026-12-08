@@ -1,0 +1,11 @@
+Validated 57 source PDFs / 170 pages; 100 parent IDs / 337 leaf IDs.
+M1 retained 1 subpart; M2 6; M3 32.
+All removed subparts retained in later lectures or E01 gap.
+Repeat evidence, gap inventory and source page links preserved.
+CSV annual/session counts match corrected mappings.
+MCQ entries/counts unchanged.
+377 unique local links checked.
+
+PDF checks:
+Exercise_Topics_and_Repeated_Questions: 96 pages; all 337 question IDs present; 38 source-checked task snippets present; 30125 text boxes within page bounds; no replacement characters; page numbers present throughout.
+Lecture_Exam_Topics_and_Year_Frequency: 199 pages; all 337 question IDs present; 38 source-checked task snippets present; 73959 text boxes within page bounds; no replacement characters; page numbers present throughout.

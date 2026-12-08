@@ -1,0 +1,102 @@
+{
+  "base": "/home/sami/Study/1st Semester/Stats",
+  "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05",
+  "files": [
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS1.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS1.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS1.pdf",
+      "sha256": "40de8f1d509d79fa6468430e5eb8ed3d7c5a4a11be07eef3da0191d75997b16b"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS2.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS2.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS2.pdf",
+      "sha256": "b24eee56c2a718dffd3c5f7b6e1634140602eb748d4251fcaf39fc5f2eb16d0c"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS3.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS3.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS3.pdf",
+      "sha256": "48088f554844903bb14d73ac82c54b0863b6c6140bd342dc5b2210eb1858d473"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS4.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS4.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS4.pdf",
+      "sha256": "ca9d453ea45b606a06533e0788f79783480d6b6e26e67ece6d552301f5b3b1da"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS5.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS5.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS5.pdf",
+      "sha256": "7c9908f0c758e954201689e4ec93d49437ccfb17127a62d9040530206d9933ce"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS6.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS6.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS6.pdf",
+      "sha256": "3ae21ed6b484a4125edcd714e0c51f8e4ae5bd06655fa0e26d28bb20868f869f"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS7.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS7.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS7.pdf",
+      "sha256": "7ddbbcdb02f5fe81c3dc035c8c68f4fe17df0419cab29fa79c17e0151aab415c"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS8.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS8.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS8.pdf",
+      "sha256": "e3c3399724f9204e1ae8d7a7d4bd869246306cc1193e8754f6c6345fdfbc696d"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS9.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS9.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS9.pdf",
+      "sha256": "181de3c5c3bb46d7abaeb0ab9d3cc95aa135847740ae6e4bacbad085de4ef5d9"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Slides/MMCS4 (1).pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Slides/MMCS4 (1).pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS4.pdf",
+      "sha256": "ca9d453ea45b606a06533e0788f79783480d6b6e26e67ece6d552301f5b3b1da"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Bibbona/annotated slides/MMCS1.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Bibbona/annotated slides/MMCS1.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS1.pdf",
+      "sha256": "4f249900762e1a80d90393987d041abb4ec495b3f892edb41413a60379ce91ba"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Bibbona/annotated slides/MMCS2.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Bibbona/annotated slides/MMCS2.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS2.pdf",
+      "sha256": "be59c0edd211eb3e19ee98e4ec9a5b0a6bdbb23f57ece4c58fe66ad481e896e0"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Bibbona/annotated slides/MMCS3.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Bibbona/annotated slides/MMCS3.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS3.pdf",
+      "sha256": "2a1597ff675f39266260fbee651fa41b39b57df2d47ae1603729e068283e4c13"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Bibbona/annotated slides/MMCS4.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Bibbona/annotated slides/MMCS4.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS4.pdf",
+      "sha256": "94c471ffd0eba0b9d2bdf61e9f6e6a4d7db12edbe0eb6209e0b50adf596a9c69"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Bibbona/annotated slides/MMCS11.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Bibbona/annotated slides/MMCS11.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Bibbona/empty slides/MMCS11.pdf",
+      "sha256": "41e5cad2a48731e1271c8b55257c160d418ad9425b4045cf7a5ea309e2371b8e"
+    },
+    {
+      "source": "/home/sami/Study/1st Semester/Stats/Annotated slides/Set4 2.pdf",
+      "backup": "/home/sami/Study/1st Semester/Stats/past exams/Removed_Duplicate_Slides_2026-12-05/Annotated slides/Set4 2.pdf",
+      "keep": "/home/sami/Study/1st Semester/Stats/Slides/Set4.pdf",
+      "sha256": "6897a88c7e0f96df3537e079e8534710978b8b19e23b2a07c9d949a1be44aeed"
+    }
+  ]
+}

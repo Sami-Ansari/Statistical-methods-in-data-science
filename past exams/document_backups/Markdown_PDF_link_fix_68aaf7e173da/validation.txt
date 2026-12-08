@@ -1,0 +1,2 @@
+Validated 9410 links against the installed Markdown Preview Enhanced click handler.
+Validated all original source files and physical PDF page references.
