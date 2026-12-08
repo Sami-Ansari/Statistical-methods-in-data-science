@@ -1,5 +1,7 @@
 # Lectures → MCQs and Written Exercises: Occurrences and Exam Years
 
+**M4/M5 source audit, 8 December 2026:** direct requested methods now determine the M4/M5 lists. Generic PMF/CDF notation, using a joint table for moments, and likelihood inputs do not add practice to those lectures. D090 E1(2) was added to M5; D049 E2(b) stays M5 because its dependent joint table does not meet the independent-maximum assumption. All **192 MCQ IDs and 337 written-subpart IDs (100 parent occurrences)** are retained. The corrected lists include source tasks, tables, MCQ alternatives and relocation records; [the complete 529-entry audit](<M4_M5_Question_Coverage_Audit.csv>) records every catalogue ID. M1–M3’s earlier written corrections remain intact.
+
 **Opening PDFs:** links open the paper or slides in your system PDF reader. Page references remain beside each link; select that page in the reader. Automatic page jumps are disabled here to work around the Markdown preview’s PDF-link problem.
 
 This index answers: **which lecture to study, which topics from it are used in MCQs and written exercise questions, how often those concepts occur, and in how many represented years**. It combines the completed quiz and exercise catalogues; it does not add worked answers. “Written” means the exercise Q/A sections of past papers, including recoverable solution-only variants.
@@ -38,16 +40,16 @@ Counts in this overview use the main subject references in section 3. Full curri
 | [M1 — Probability and its axioms](<../Bibbona/empty%20slides/MMCS1.pdf>); Bibbona | 16 | **17 MCQs**; 15 sessions; **5 years**: 2020, 2021, 2022, 2023, 2024 | **1 exercise / 1 subpart**; 1 session; **1 year**: 2021 |
 | [M2 — Counting equally likely outcomes](<../Bibbona/empty%20slides/MMCS2.pdf>); Bibbona | 12 | **20 MCQs**; 14 sessions; **4 years**: 2020, 2021, 2022, 2023 | **5 exercises / 6 subparts**; 4 sessions; **2 years**: 2021, 2023 |
 | [M3 — Conditional probability, Bayes and independence](<../Bibbona/empty%20slides/MMCS3.pdf>); Bibbona | 22 | **25 MCQs**; 17 sessions; **6 years**: 2020, 2021, 2022, 2023, 2024, 2025 | **17 exercises / 32 subparts**; 13 sessions; **5 years**: 2020, 2021, 2022, 2023, 2024 |
-| [M4 — Random variables and distribution functions](<../Bibbona/empty%20slides/MMCS4.pdf>); Bibbona | 17 | **11 MCQs**; 9 sessions; **6 years**: 2020, 2021, 2022, 2023, 2024, 2025 | **22 exercises / 33 subparts**; 15 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
-| [M5 — Joint and conditional distributions](<../Bibbona/empty%20slides/MMCS5.pdf>); Bibbona | 15 | **14 MCQs**; 12 sessions; **6 years**: 2021, 2022, 2023, 2024, 2025, 2026 | **12 exercises / 22 subparts**; 10 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
-| [M6 — Transformations of random variables](<../Bibbona/empty%20slides/MMCS6.pdf>); Bibbona | 11 | **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026 | **11 exercises / 20 subparts**; 9 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026 |
-| [M7 — Minima, maxima and order statistics](<../Bibbona/empty%20slides/MMCS7.pdf>); Bibbona | 5 | **2 MCQs**; 1 session; **1 year**: 2023 | **4 exercises / 4 subparts**; 4 sessions; **3 years**: 2020, 2022, 2025 |
+| [M4 — Random variables and distribution functions](<../Bibbona/empty%20slides/MMCS4.pdf>); Bibbona | 17 | **2 MCQs**; 1 session; **1 year**: 2023 | **9 exercises / 13 subparts**; 7 sessions; **4 years**: 2020, 2023, 2024, 2025 |
+| [M5 — Joint and conditional distributions](<../Bibbona/empty%20slides/MMCS5.pdf>); Bibbona | 15 | **8 MCQs**; 8 sessions; **4 years**: 2021, 2024, 2025, 2026 | **10 exercises / 16 subparts**; 9 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
+| [M6 — Transformations of random variables](<../Bibbona/empty%20slides/MMCS6.pdf>); Bibbona | 11 | **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026 | **10 exercises / 17 subparts**; 8 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026 |
+| [M7 — Minima, maxima and order statistics](<../Bibbona/empty%20slides/MMCS7.pdf>); Bibbona | 5 | **2 MCQs**; 1 session; **1 year**: 2023 | **3 exercises / 3 subparts**; 3 sessions; **2 years**: 2020, 2025 |
 | [M8 — Expectation, variance, covariance and MGFs](<../Bibbona/empty%20slides/MMCS8.pdf>); Bibbona | 42 | **82 MCQs**; 26 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | **40 exercises / 61 subparts**; 21 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 | [M9 — Discrete probability families](<../Bibbona/empty%20slides/MMCS9.pdf>); Bibbona | 25 | **29 MCQs**; 15 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | **44 exercises / 69 subparts**; 22 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
-| [M10 — Continuous probability families](<../Bibbona/empty%20slides/MMCS10.pdf>); Bibbona | 29 | **62 MCQs**; 23 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | **50 exercises / 114 subparts**; 25 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
+| [M10 — Continuous probability families](<../Bibbona/empty%20slides/MMCS10.pdf>); Bibbona | 29 | **62 MCQs**; 23 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | **49 exercises / 112 subparts**; 25 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 | [M11 — Quantiles, convergence, LLN and CLT](<../Bibbona/empty%20slides/MMCS11.pdf>); Bibbona | 38 | **20 MCQs**; 15 sessions; **6 years**: 2021, 2022, 2023, 2024, 2025, 2026 | **16 exercises / 19 subparts**; 13 sessions; **6 years**: 2020, 2021, 2022, 2023, 2025, 2026 |
 | [D — Distributions: Gaussian vectors, chi-square, t and F](<../Mastrantonio/slides/Distributions.pdf>); Mastrantonio | 36 | **39 MCQs**; 23 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | **27 exercises / 43 subparts**; 18 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
-| [SS — Sample statistics, sampling laws and delta method](<../Mastrantonio/slides/Sample%20statistics.pdf>); Mastrantonio | 19 | **15 MCQs**; 11 sessions; **6 years**: 2020, 2021, 2022, 2023, 2025, 2026 | **21 exercises / 46 subparts**; 18 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
+| [SS — Sample statistics, sampling laws and delta method](<../Mastrantonio/slides/Sample%20statistics.pdf>); Mastrantonio | 19 | **15 MCQs**; 11 sessions; **6 years**: 2020, 2021, 2022, 2023, 2025, 2026 | **20 exercises / 45 subparts**; 18 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 | [PE — Point estimation, bias, MSE and Fisher information](<../Mastrantonio/slides/Point%20Estimate.pdf>); Mastrantonio | 53 | **32 MCQs**; 18 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | **30 exercises / 67 subparts**; 21 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 | [HT — Hypothesis tests, p-values and confidence intervals](<../Mastrantonio/slides/hypothesis%20testing.pdf>); Mastrantonio | 68 | **38 MCQs**; 21 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | **32 exercises / 71 subparts**; 22 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 | [MC — Monte Carlo methods](<../Mastrantonio/slides/monte%20carlo%20short.pdf>); Mastrantonio | 33 | **1 MCQ**; 1 session; **1 year**: 2025 | **0 exercises / 0 subparts**; 0 sessions; **0 years** — no catalogue occurrence |
@@ -112,6 +114,7 @@ The shared stem and requested task below are transcribed from the paper; only li
 | Year / original subpart / source page | Original requested task (transcribed) | M1 method |
 | --- | --- | --- |
 | 2021 — [D031 E1(a) p.1](<pdf_links/D031_2021-06-30.pdf>) | What is the probability that the individual likes both smartphone 1 and smartphone 2? | Two-event union/intersection identity — M1 p.13. |
+
 
 
 ### M2 — Counting equally likely outcomes
@@ -221,6 +224,7 @@ For the 15 extended-counting subparts, see **E01 in section 4**. M2 supplies fou
 | Year / original subpart / source page | Original requested task (transcribed; typography normalized) | Method taught in this lecture |
 | --- | --- | --- |
 | 2023 — [D079 E1(a) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>) | Determine the probability mass function (pmf) of X. | T03 — [M2 pp.2–11](<../Bibbona/empty%20slides/MMCS2.pdf>) |
+
 
 
 ### M3 — Conditional probability, Bayes and independence
@@ -499,6 +503,7 @@ A mixture or posterior genuinely tests M3 even when another deck supplies a bran
 | 2024 — [D101 E1(2) p.1](<exercises/2023-2024/04%20-%20september/Exercises%20Fontana.pdf>) | If Alan wins the game, what is the probability that he needed only two points to do so? | T04 — [M3 pp.2–6,21](<../Bibbona/empty%20slides/MMCS3.pdf>) |
 
 
+
 ### M4 — Random variables and distribution functions
 
 Source: [Bibbona/empty slides/MMCS4.pdf](<../Bibbona/empty%20slides/MMCS4.pdf>); 17 physical pages. Core lecture deck.
@@ -507,283 +512,160 @@ Source: [Bibbona/empty slides/MMCS4.pdf](<../Bibbona/empty%20slides/MMCS4.pdf>);
 
 - **T07 — Random variables, PMFs, PDFs, CDFs, support, survival**: Normalize distributions; sum/integrate over events; distinguish point masses from continuous density.
 
-**Exam connection totals:** **11 MCQs**; 9 sessions; **6 years**: 2020, 2021, 2022, 2023, 2024, 2025. **22 exercises / 33 subparts**; 15 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+**Exam connection totals:** **2 MCQs**; 1 session; **1 year**: 2023. **9 exercises / 13 subparts**; 7 sessions; **4 years**: 2020, 2023, 2024, 2025.
 
 | Tested concept | Physical lecture pages | MCQ occurrence / session / year counts | Written occurrence / session / year counts |
 | --- | --- | --- | --- |
 | G06 — Construct a density matching selected CDF values | [M4 pp.10–16](<../Bibbona/empty%20slides/MMCS4.pdf>) | **0 MCQs**; 0 sessions; **0 years** — no catalogue occurrence | **1 exercise / 1 subpart**; 1 session; **1 year**: 2025 |
-| T07 — PMF/PDF/CDF, support and survival | [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) | **11 MCQs**; 9 sessions; **6 years**: 2020, 2021, 2022, 2023, 2024, 2025 | **22 exercises / 33 subparts**; 15 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
+| T07 — PMF/PDF/CDF, support and survival | [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) | **2 MCQs**; 1 session; **1 year**: 2023 | **9 exercises / 13 subparts**; 7 sessions; **4 years**: 2020, 2023, 2024, 2025 |
 
-#### MCQs asked in the exam papers — question stems and years
+#### MCQs asked — source questions, alternatives and years
 
-| Year / session | Paper question / physical page | Exam question, restated | Concepts from this lecture |
-| --- | --- | --- | --- |
-| **2020**; 2020-02-03 | [D001 Q1.3 p.1](<quizes/2020/20200203/01%20Quiz%20part%20I.pdf>) | X takes values 2.3,3.3,4.3 with probabilities 0.3,0.6,0.1. Calculate Var(−2X+4). | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2020**; 2020-07-01 | [D008 Q1 p.1](<quizes/2020/20200701/portale%20quiz%2001%2002.pdf>) | X has a Binomial(3,1/3) distribution. Which of the proposed statements about its probabilities and expected value is false? | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2021**; 2021-09-15 | [D040 Q4 p.1](<quizes/2021/20210915/part2%20-%20quizzes%20and%20exercises%20-%20sols.pdf>) | A Kolmogorov–Smirnov goodness-of-fit test compares the empirical CDF with a specified null CDF. Which rejection rule is correct for the supremum-distance statistic? **Remaining theory gap:** S13 — Goodness-of-fit tests: chi-square and Kolmogorov–Smirnov (Partial lecture). | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2022**; 2022-01-31 | [D043 Q1.3 p.1](<quizes/2022/20220131/20220131%20quiz%20sol%20version%20a.pdf>) | X counts successes in a sample of size 3 drawn without replacement from five objects, three of them successes. Which proposed statement about its support or probabilities is false? | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2022**; 2022-01-31 | [D045 Q1 p.1](<quizes/2022/20220131/20220131part%202.pdf>) | Which proposed statement correctly defines convergence in distribution? Compare CDF convergence at continuity points with statements involving probabilities of deviations. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2023**; Exams 2022-2023/02 Exam February 10 | [D070 QA1.3 p.1](<quizes/2022-2023/02%20Exam%20February%2010/20230210_A_B%20quiz%20probability.pdf>) | For a continuous random variable with density f, which integral correctly defines F(x)? Choose the correct lower/upper limits and integration variable. A prose-symbol typo is retained in one version. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2023**; Exams 2022-2023/02 Exam February 10 | [D070 QB1.3 p.2](<quizes/2022-2023/02%20Exam%20February%2010/20230210_A_B%20quiz%20probability.pdf>) | For a continuous random variable with density f, which integral correctly defines F(x)? Choose the correct lower/upper limits and integration variable. A prose-symbol typo is retained in one version. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2024**; Exams 2023-2024/01 - January | [D086 Q1.4 p.1](<quizes/2023-2024/01%20-%20January/Quiz%20Fontana%20-%20%20Solution.pdf>) | X~Normal(10,9), where9 is the variance. Express P(X>13) using the standard normal CDF. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2024**; Exams 2023-2024/02- February | [D092 Q1.4 p.1](<quizes/2023-2024/02-%20February/Quiz%20-%20Fontana.pdf>) | X~Normal(10,9²). Express P(X<13) using the standard normal CDF. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2024**; Exams 2023-2024/03 - June | [D098 QA1.4 p.1](<quizes/2023-2024/03%20-%20June/Quiz%20-%20Fontana.pdf>) | X~Normal(20,4²). Express P(X<12) using the standard normal CDF. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| **2025**; 2025-09-01 | [D123 Q2 p.1](<quizes/2025/probability/250901_quiz.pdf>) | A total duration T is Uniform(0,24). Calculate P(T>3 given T>1). | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+Every retained MCQ below includes all printed alternatives. Generic CDF/PMF notation or a joint-table input alone does not determine the main-method assignment.
 
-#### Written exercise questions — shared data, subparts and years
+##### 2023 — D070 QA1.3: CDF as integral of a continuous density
 
-##### 2020 — D002 E1: Calories in uniform crisp toasts
+**Year/session:** **2023**; Exams 2022-2023/02 Exam February 10. **Source:** [D070 QA1.3 p.1](<quizes/2022-2023/02%20Exam%20February%2010/20230210_A_B%20quiz%20probability.pdf>).
 
-**Year/session:** **2020**; 2020-02-03. **Source:** [D002 E1(a) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>). **Version/form:** A.
+**Paper question (transcribed; notation normalized):** Let X be a random variable with probability density function fX(x), fX(x)>0, x∈ℝ. The cumulative distribution function of X, FX(t), is defined as:
 
-**Shared question data and assumptions:** Independent toast calories U(32,36); compare one toast, two-toast sum and total of 75.
+| Original option / order | Printed alternative |
+| --- | --- |
+| A | ∫ from −t to t of fX(x) dx |
+| B | ∫ from −∞ to +∞ of fX(x) dx |
+| C | ∫ from −∞ to t of fX(x) dx |
+| D | ∫ from −∞ to x of fX(t) dt |
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2020 — [D002 E1(a) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) | Calculate the probability that one toast exceeds 35 calories. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+**Lecture:** [M4 pp.11–12](<../Bibbona/empty%20slides/MMCS4.pdf>) — CDF as an integral.
 
-##### 2020 — D003 E2: Select IT and mathematics students
+**Source notation/date:** the alternatives mix x and t as evaluation/dummy symbols. Both versions’ printed wording is preserved rather than silently repaired. The underlying day 06 is overwritten to 10 February 2023; same-folder A/B contributes one session.
 
-**Year/session:** **2020**; 2020-02-17. **Source:** [D003 E2(a) p.1](<exercises/2020/20200217/02%20Exercises%20part%20I.pdf>). **Version/form:** A.
+##### 2023 — D070 QB1.3: CDF density-integral definition, second version
 
-**Shared question data and assumptions:** Select 15 without replacement from 10 IT and 10 mathematics students.
+**Year/session:** **2023**; Exams 2022-2023/02 Exam February 10. **Source:** [D070 QB1.3 p.2](<quizes/2022-2023/02%20Exam%20February%2010/20230210_A_B%20quiz%20probability.pdf>).
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2020 — [D003 E2(a) p.1](<exercises/2020/20200217/02%20Exercises%20part%20I.pdf>) | Determine iT count PMF and positive-probability support. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+**Paper question (transcribed; notation normalized):** Let X be a random variable with probability density function fX(x), fX(x)>0, x∈ℝ. The cumulative distribution function of X, FX(x), is defined as:
 
-##### 2020 — D005 E2: Restaurant dinner costs and refund
+| Original option / order | Printed alternative |
+| --- | --- |
+| A | ∫ from −t to t of fX(x) dx |
+| B | ∫ from −∞ to +∞ of fX(x) dx |
+| C | ∫ from −∞ to t of fX(x) dx |
+| D | ∫ from −∞ to x of fX(t) dt |
 
-**Year/session:** **2020**; 2020-07-01. **Source:** [D005 E2(b) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>). **Version/form:** Not stated.
+**Lecture:** [M4 pp.11–12](<../Bibbona/empty%20slides/MMCS4.pdf>) — CDF as an integral.
 
-**Shared question data and assumptions:** Joint meal-price table (rows/columns12,15,20): rows(.05,.05,.10),(.05,.10,.35),(0,.20,.10). Refund is |X−Y|; n=100 couples for final count.
+**Source notation/date:** version B prints FX(x), while version A prints FX(t); the same alternatives are retained. The archive comparison treats this as the already-flagged notation inconsistency, not a new task. This is the same normalized session as version A.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2020 — [D005 E2(b) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Calculate the probability that both dinner prices are at most15. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+#### Written exercise questions — original requests, data and years
+
+Only directly requested univariate PMF/PDF/CDF/support methods are included. Shared data is restated from the paper; source tasks and tables are transcribed with normalized mathematical typography. Mixed inputs and derived applications are stated explicitly. Questions assigned elsewhere remain in the full catalogue and the relocation list.
 
 ##### 2020 — D006 E1: Fertilizer weights: density and shifted exponentials
 
 **Year/session:** **2020**; 2020-07-01. **Source:** [D006 E1(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%20I.pdf>). **Version/form:** Not stated.
 
-**Shared question data and assumptions:** 100 iid bags. Part a uses k exp(x−48) on [48,51]; part b changes the model to Xi=49+Yi with Yi~Exp(1).
+**Shared data (checked against the paper):** X₁,…,X₁₀₀ are iid actual net weights of nominal 50-lb fertilizer bags. For part (a), f(x)=k exp(x−48) for 48≤x≤51 and 0 otherwise. Part (b) changes the model to Xi=49+Yi with Yi exponential; those later moment/CLT tasks are not M4 practice.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2020 — [D006 E1(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%20I.pdf>) | Normalize the truncated exponential-shaped PDF. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-
-##### 2021 — D023 E1: Ranked soccer teams allocated home and away
-
-**Year/session:** **2021**; 2021-02-23. **Source:** [D023 E1(c) p.1](<exercises/2021/20210223/Exam%20SMDS%202%20-%20Ex1a%20sol.pdf>). **Version/form:** Not stated.
-
-**Shared question data and assumptions:** Ten ranked teams split uniformly into five home/five away teams; generalize to 2n teams and top n.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2021 — [D023 E1(c) p.1](<exercises/2021/20210223/Exam%20SMDS%202%20-%20Ex1a%20sol.pdf>) | Determine general PMF of top-n teams playing at home. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-
-##### 2021 — D031 E2: Number of card suits represented
-
-**Year/session:** **2021**; 2021-06-30. **Source:** [D031 E2(1) p.1](<pdf_links/D031_2021-06-30.pdf>). **Version/form:** A.
-
-**Shared question data and assumptions:** Draw3 cards from 12 cards with 4 per suit for part 1. Part 2 supplies a PMF for suits in a five-card hand from 52 cards.
-
-**Source clarification:** Source recheck: Exercise 2 part 1 draws three cards from a 12-card deck; part 2 explicitly changes to a five-card hand from 52 cards. Its four-suit PMF is therefore not contradicted by a three-card condition. Uppercase .PDF page 1 was visually checked.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2021 — [D031 E2(1) p.1](<pdf_links/D031_2021-06-30.pdf>) | Determine the probability mass function (pmf) of Y. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-
-##### 2022 — D056 E2: Packet retransmission capped at ten attempts
-
-**Year/session:** **2022**; 2022-09-12. **Source:** [D056 E2(1) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>). **Version/form:** A.
-
-**Shared question data and assumptions:** Independent transmissions succeed with probabilityp. Retransmit until success, but stop after ten attempts; two independent packets in part 2.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2022 — [D056 E2(1) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Find the pMF of a capped geometric transmission count. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-
-##### 2023 — D061 E2: Fixed positions in a random permutation
-
-**Year/session:** **2023**; folder year, old printed date differs; Exams 2022-2023/01 Exam January 24th. **Source:** [D061 E2(2.b.i) p.1](<exercises/2022-2023/01%20Exam%20January%2024th/Prob%20-%20exercises%20A.pdf>). **Version/form:** A.
-
-**Shared question data and assumptions:** Draw all n numbered balls without replacement; X counts matches between ball number and draw position. Finalpart changes to replacement with n=4.
-
-**Source clarification:** Stored under January 2023, but the paper prints12 September 2022. Report counts use the folder session and retain the printed conflict.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2023 — [D061 E2(2.b.i) p.1](<exercises/2022-2023/01%20Exam%20January%2024th/Prob%20-%20exercises%20A.pdf>) | Determine fixed-position PMF for n=4 without replacement. **Remaining theory gap:** E01 — Extended combinatorics: circular arrangements, matchings, occupancy and derangements (Partial lecture). | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-
-##### 2023 — D062 E2: Fixed positions in a random permutation, version B
-
-**Year/session:** **2023**; Exams 2022-2023/01 Exam January 24th. **Source:** [D062 E2(2.b.i) p.1](<exercises/2022-2023/01%20Exam%20January%2024th/Prob%20-%20exercises%20B.pdf>). **Version/form:** B.
-
-**Shared question data and assumptions:** Draw all n numbered balls without replacement; X counts matches between ball number and draw position. Finalpart changes to replacement with n=4. Version B repeats this experiment and the five requested tasks.
-
-**Source clarification:** The normal gate is Z≥−1.645, not Z≥+1.645. Both gates give the same prior probability of typeA, but posterior/tested-device targets differ. Crossed-out template text is not an extra question.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2023 — [D062 E2(2.b.i) p.1](<exercises/2022-2023/01%20Exam%20January%2024th/Prob%20-%20exercises%20B.pdf>) | Determine fixed-position PMF for n=4 without replacement. **Remaining theory gap:** E01 — Extended combinatorics: circular arrangements, matchings, occupancy and derangements (Partial lecture). | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-
-##### 2023 — D079 E1: Colors represented in a sample from an urn
-
-**Year/session:** **2023**; Exams 2022-2023/04 Exam September 04. **Source:** [D079 E1(a) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>). **Version/form:** A.
-
-**Shared question data and assumptions:** 15 balls, five per color; draw4 without replacement; separate supplied variableY has masses.2,.3,.5 at 0,1,2.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2023 — [D079 E1(a) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>) | Determine the probability mass function (pmf) of X. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2020 — [D006 E1(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%20I.pdf>) | Determine k such that f(x) is a legitimate probability density function. | T07 — [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
 ##### 2023 — D079 E2: Reaction time with inverse-square density
 
 **Year/session:** **2023**; Exams 2022-2023/04 Exam September 04. **Source:** [D079 E2(a) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>). **Version/form:** A.
 
-**Shared question data and assumptions:** f(x)=5/(4x²) on[1,5], zero elsewhere; formulas visually checked.
+**Shared data (checked against the paper):** Reaction time X (seconds) has density fX(x)=5/(4x²) for 1≤x≤5 and 0 otherwise. Part (b) asks for the expectation and belongs to M8; parts (a) and (c) directly use a generic PDF/CDF.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2023 — [D079 E2(a) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>) | Determine piecewise CDF by integrating the PDF. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2023 — [D079 E2(c) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>) | Calculate the probability reaction time is at most two. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2023 — [D079 E2(a) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>) | Obtain the cumulative distribution function. | T07 — [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2023 — [D079 E2(c) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>) | What is the probability that the reaction time is at most 2 sec? | T07 — [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
 ##### 2024 — D084 E1: Overbooked flights and arrival events
 
 **Year/session:** **2024**; Exams 2023-2024/01 - January. **Source:** [D084 E1(1) p.1](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>). **Version/form:** A.
 
-**Shared question data and assumptions:** 40 seats,45 tickets; supplied Y table prints42 twice (one likely43), masses sum1. Four independent flights; two friends with probabilities.4,.5,joint.3.
+**Shared data (checked against the paper):** A plane has 40 seats and 45 ticketed passengers. Y counts the passengers who show up. Use the supplied PMF below. Only part 1 is M4 practice; the repeated-flight binomial task and arrival-independence question have their own lecture assignments.
 
-**Source clarification:** January academic-year folder versus printed 05 February 2024. The table prints42 twice; the seat-threshold event is unaffected, but do not silently relabel the PMF. The handwritten joint arrival probability also differs from the statement.
+| y (as printed) | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 42 | 44 | 45 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| pY(y) | .05 | .11 | .11 | .15 | .25 | .16 | .06 | .05 | .03 | .02 | .01 |
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+**Source limitation:** the table prints 42 twice; it has not been silently relabelled. That typo is above the 40-seat threshold, so it does not change the event requested here. Stored in the January 2024 folder; the paper prints 05 February 2024.
+
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2024 — [D084 E1(1) p.1](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>) | Calculate the probability all arriving passengers can be accommodated. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2024 — [D084 E1(1) p.1](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>) | What is the probability that the flight will accommodate all ticketed passengers who show up? | T07 — [M4 pp.4–9](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
 ##### 2024 — D084 E2: Age mixture of inverse-square reaction-time models
 
 **Year/session:** **2024**; Exams 2023-2024/01 - January. **Source:** [D084 E2(1) p.2](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>). **Version/form:** A.
 
-**Shared question data and assumptions:** Age7:5/(4x²) on[1,5]; age 10:k/x² on[1,6]; population20%age 7,80%age 10; threshold4.
+**Shared data (checked against the paper):** For age 7, fX₁(x)=5/(4x²) on [1,5], zero elsewhere. For age 10, fX₂(x)=k/x² on [1,6], zero elsewhere. Part 1 asks for normalization only. Part 2 later samples from a population with 20% aged 7 and 80% aged 10; its mixture/Bayes tasks are M3 practice.
 
-**Source clarification:** January academic-year folder versus printed 05 February 2024. The table prints42 twice; the seat-threshold event is unaffected, but do not silently relabel the PMF. The handwritten joint arrival probability also differs from the statement.
+**Date note:** January 2024 folder; printed 05 February 2024. The folder grouping is retained for frequencies.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2024 — [D084 E2(1) p.2](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>) | Normalize the second reaction-time density. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2024 — [D084 E2(2.a) p.2](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>) | What is the probability that the reaction time of the extracted child is less than 4 seconds? | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2024 — [D084 E2(1) p.2](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>) | Determine the value of k for fX₂(x) to be a legitimate probability density function. | T07 — [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
 ##### 2024 — D096 E1: First player to ten game wins
 
 **Year/session:** **2024**; Exams 2023-2024/03 - June. **Source:** [D096 E1(2.i) p.1](<exercises/2023-2024/03%20-%20June/Exercises%20-%20Fontana.pdf>). **Version/form:** A.
 
-**Shared question data and assumptions:** Independent games: A wins with probability p, B with probability1−p; stop when either reaches ten wins. Then allow draws with probability1−p−q.
+**Shared data (checked against the paper):** Two friends play independent games until one has won ten games. X is the number of games played. The original no-draw case uses win probabilities p and 1−p and has X∈{10,…,19}. Part 2 adds draws with probabilities p, q and 1−p−q>0. Only its possible-values question is included in M4; the PMF and extended count probability remain under M9/E01.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2024 — [D096 E1(2.i) p.1](<exercises/2023-2024/03%20-%20June/Exercises%20-%20Fontana.pdf>) | Determine the support of stopping time when draws are possible. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2024 — [D096 E1(2.i) p.1](<exercises/2023-2024/03%20-%20June/Exercises%20-%20Fontana.pdf>) | If a draw is possible, with P(SA)=p, P(SB)=q, and P(draw)=1−p−q>0, what are the possible values of X? | T07 — [M4 pp.2–4](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
 ##### 2024 — D102 E1: Symmetric three-point distribution with unknown mass
 
 **Year/session:** **2024**; Exams 2023-2024/04 - september. **Source:** [D102 E1(1) p.1](<exercises/2023-2024/04%20-%20september/Exiercise%20Mastrantonio.pdf>). **Version/form:** Not stated.
 
-**Shared question data and assumptions:** Three-point PMF: P(−1)=P(1)=θ/2, P(0)=1−θ. Observed n=10 with n0=4 and n1=3. The first moment is zero for every θ; the second moment is informative.
+**Shared data (checked against the paper):** X takes values −1,0,1 with P(X=−1)=θ/2, P(X=1)=θ/2 and P(X=0)=1−θ. The parent later supplies n=10 observations with n₀=4 and n₁=3. Those data are for the likelihood/moment-estimation tasks; admissibility in part 1 uses only the PMF.
 
-**Source clarification:** The first raw moment is zero for every θ. A method-of-moments estimate must use an informative higher moment; do not force a first-moment inversion.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2024 — [D102 E1(1) p.1](<exercises/2023-2024/04%20-%20september/Exiercise%20Mastrantonio.pdf>) | Determine the admissible parameter range. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-
-##### 2025 — D124 E2: Typing counts, errors and Poisson thinning
-
-**Year/session:** **2025**; 2025-summer (undated filename). **Source:** [D124 E2(1) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>). **Version/form:** Not stated.
-
-**Shared question data and assumptions:** Average200 typed digits per minute, with independent error probability.001 per digit. Compare a fixed eight-digit name and a random one-minute digit count.
-
-**Source clarification:** Filename supplies only an undated2025 summer label. The bonus convolution part is included. Zero errors in a random Poisson number of digits differs from zero errors in a fixed eight-digit name.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2025 — [D124 E2(1) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Choose and justify a probability distribution for W, the number of digits typed in one minute. Use that model for the remaining parts. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2024 — [D102 E1(1) p.1](<exercises/2023-2024/04%20-%20september/Exiercise%20Mastrantonio.pdf>) | Determine which values of θ are admissible. | T07 — [M4 pp.4–9](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
 ##### 2025 — D119 E2: Asymmetric three-point PMF, transformation and a limit
 
 **Year/session:** **2025**; Exams 2024-2025/01 January. **Source:** [D119 E2(1) p.1](<exercises/2025/probability/250121_part2_B.pdf>). **Version/form:** B.
 
-**Shared question data and assumptions:** P(X=−1)=θ/3, P(X=0)=2θ/3, P(X=1)=1−θ. Transform Y=exp(X²). The final sequence uses the same fixed X divided by sqrt(n), rather than a sum of new iid variables.
+**Shared data (checked against the paper):** X takes values −1,0,1 with P(X=−1)=θ/3, P(X=0)=2θ/3 and P(X=1)=1−θ. Part 5 asks for a continuous Z whose CDF matches FX at the three specified points. Variance, the transformed variable exp(X²), and a limit sequence are separate later-method tasks.
 
-**Source clarification:** Final sequence is the same fixed X divided by sqrt(n); it is not a sum of iid copies. The conditional-duration wording should distinguish total time from additional time.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2025 — [D119 E2(1) p.1](<exercises/2025/probability/250121_part2_B.pdf>) | Determine the admissible theta values. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2025 — [D119 E2(3) p.1](<exercises/2025/probability/250121_part2_B.pdf>) | Determine parameter minimizing the variance and its interpretation. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2025 — [D119 E2(4) p.1](<exercises/2025/probability/250121_part2_B.pdf>) | For Y=exp(X²), find the probability mass function and plot its distribution function. The source calls this a density despite the variable being discrete. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2025 — [D119 E2(5) p.1](<exercises/2025/probability/250121_part2_B.pdf>) | Construct a continuous density fZ whose CDF satisfies FZ(−1)=FX(−1), FZ(0)=FX(0) and FZ(1)=FX(1). There are infinitely many possible constructions. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>); G06 — [M4 pp.10–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2025 — [D119 E2(1) p.1](<exercises/2025/probability/250121_part2_B.pdf>) | Determine which values of θ are admissible. | T07 — [M4 pp.4–9](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2025 — [D119 E2(5) p.1](<exercises/2025/probability/250121_part2_B.pdf>) | Write down the probability density fZ(z) of a continuous random variable Z such that its probability distribution FZ(z) has the same values as that of X at the three points −1, 0, 1, therefore such that FZ(−1)=FX(−1), FZ(0)=FX(0), FZ(1)=FX(1). Be aware that there are infinite possible solutions. | T07 / G06 — [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
 ##### 2025 — D121 E1: Linear density with lower endpoint one
 
 **Year/session:** **2025**; Exams 2024-2025/02 february. **Source:** [D121 E1(1) p.1](<exercises/2025/probability/250207_part2.pdf>). **Version/form:** Not stated.
 
-**Shared question data and assumptions:** PDF fX(x)=2x−1 on[1,A], zero elsewhere. Transform Y=log X and consider (X+n)/n. The lower support differs from D122.
+**Shared data (checked against the paper):** X has density fX(x)=2x−1 for 1≤x≤A and 0 elsewhere. The lower endpoint is 1 in the question paper. Only normalization and the original-variable CDF are M4 practice; later moments, logarithmic transformations and convergence remain with their methods.
 
-**Source clarification:** Printed support is[1,A], whereas D122 prints[1/2,A]. The maximum-call product requires independence not explicitly stated.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2025 — [D121 E1(1) p.1](<exercises/2025/probability/250207_part2.pdf>) | Normalize the density by finding A. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2025 — [D121 E1(2) p.1](<exercises/2025/probability/250207_part2.pdf>) | Find the cDF of the original variable. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2025 — [D121 E1(5) p.1](<exercises/2025/probability/250207_part2.pdf>) | Define Y=log X and calculate P(Y<log(1.5)). | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-
-##### 2025 — D121 E2: Poisson calls to two clerks and their maximum
-
-**Year/session:** **2025**; Exams 2024-2025/02 february. **Source:** [D121 E2(1) p.1](<exercises/2025/probability/250207_part2.pdf>). **Version/form:** Not stated.
-
-**Shared question data and assumptions:** Daily call counts are unbounded nonnegative integers; supplied means 25 and 30, threshold35. Independence between the clerks is required for the maximum CDF product but is not explicitly stated.
-
-**Source clarification:** Printed support is[1,A], whereas D122 prints[1/2,A]. The maximum-call product requires independence not explicitly stated.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2025 — [D121 E2(1) p.1](<exercises/2025/probability/250207_part2.pdf>) | Choose and justify a daily call-count model. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2025 — [D121 E2(3) p.1](<exercises/2025/probability/250207_part2.pdf>) | Write formulas for P(A>35) and P(B>35). | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2025 — [D121 E1(1) p.1](<exercises/2025/probability/250207_part2.pdf>) | Find A. | T07 — [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2025 — [D121 E1(2) p.1](<exercises/2025/probability/250207_part2.pdf>) | Calculate the distribution function FX(x) of X. | T07 — [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
 ##### 2025 — D122 E1: Worked lower-endpoint-one-half variant of the linear density
 
 **Year/session:** **2025**; Exams 2024-2025/02 february. **Source:** [D122 E1(1) p.1](<exercises/2025/probability/250207_part2_sol.pdf>). **Version/form:** Not stated.
 
-**Shared question data and assumptions:** Same PDF2x−1 and eight tasks as D121 Exercise 1, but support starts at 1/2 rather than 1. The changed support means this does not solve the whole D121 paper unchanged.
+**Shared data (checked against the paper):** The solution sheet explicitly restates a changed-support variant: fX(x)=2x−1 for 1/2≤x≤A and 0 elsewhere. Its lower endpoint is 1/2, unlike D121. The printed tasks are recoverable, so they are retained as a distinct variant in the same folder session; its duplicate Exercise 2 adds no new occurrence.
 
-**Source clarification:** Exercise 1 is a different-support version, so its constants/moments do not solve D121 Exercise 1. Exercise 2 is a genuine companion; its maximum formula repeats the 25-rate factor where the second factor should use30.
+**Recoverable solution variant:** only the explicitly printed/restated requests are transcribed. The changed support is retained; missing original wording has not been invented.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2025 — [D122 E1(1) p.1](<exercises/2025/probability/250207_part2_sol.pdf>) | Normalize the changed-support density by finding A. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2025 — [D122 E1(2) p.1](<exercises/2025/probability/250207_part2_sol.pdf>) | Find the cDF with the changed lower support. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2025 — [D122 E1(5) p.1](<exercises/2025/probability/250207_part2_sol.pdf>) | For the changed-support density, define Y=log X and calculate P(Y<log(1.5)). | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2025 — [D122 E1(1) p.1](<exercises/2025/probability/250207_part2_sol.pdf>) | Find A. | T07 — [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
+| 2025 — [D122 E1(2) p.1](<exercises/2025/probability/250207_part2_sol.pdf>) | Calculate the distribution function FX(x) of X. | T07 — [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
-##### 2026 — D125 E1: Sum, difference and squared difference of Bernoulli variables
 
-**Year/session:** **2026**; 2026-09-15. **Source:** [D125 E1(3) p.1](<exercises/2026/probability/260915_part2.pdf>). **Version/form:** Not stated.
-
-**Shared question data and assumptions:** Independent X,Y~Bernoulli(.4). Define U=X−Y, V=X+Y and W=U²+1.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2026 — [D125 E1(3) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the PMF and CDF of U=X−Y. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-| 2026 — [D125 E1(8) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the PMF and CDF of W=U²+1. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
-
-##### 2026 — D125 E2: Exponential computation time and token affordability
-
-**Year/session:** **2026**; 2026-09-15. **Source:** [D125 E2(3) p.1](<exercises/2026/probability/260915_part2.pdf>). **Version/form:** Not stated.
-
-**Shared question data and assumptions:** T~Exponential(rate 3/2); allocation1.2 tokens, cost.1+T². The final task uses independent budget B~Uniform(0,2).
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2026 — [D125 E2(3) p.1](<exercises/2026/probability/260915_part2.pdf>) | With cost C=0.1+T² and fixed allocation1.2, calculate the probability of affording at least one answer. | T07 — [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>) |
 
 ### M5 — Joint and conditional distributions
 
@@ -793,170 +675,321 @@ Source: [Bibbona/empty slides/MMCS5.pdf](<../Bibbona/empty%20slides/MMCS5.pdf>);
 
 - **T08 — Joint, marginal, conditional laws; independent random variables**: Read joint tables; sum out variables; condition by dividing by a marginal; check factorization.
 
-**Exam connection totals:** **14 MCQs**; 12 sessions; **6 years**: 2021, 2022, 2023, 2024, 2025, 2026. **12 exercises / 22 subparts**; 10 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+**Exam connection totals:** **8 MCQs**; 8 sessions; **4 years**: 2021, 2024, 2025, 2026. **10 exercises / 16 subparts**; 9 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
 
 | Tested concept | Physical lecture pages | MCQ occurrence / session / year counts | Written occurrence / session / year counts |
 | --- | --- | --- | --- |
-| T08 — Joint, marginal, conditional laws and independence of variables | [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) | **14 MCQs**; 12 sessions; **6 years**: 2021, 2022, 2023, 2024, 2025, 2026 | **12 exercises / 22 subparts**; 10 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
+| T08 — Joint, marginal, conditional laws and independence of variables | [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) | **8 MCQs**; 8 sessions; **4 years**: 2021, 2024, 2025, 2026 | **10 exercises / 16 subparts**; 9 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 
-#### MCQs asked in the exam papers — question stems and years
+#### MCQs asked — source questions, alternatives and years
 
-| Year / session | Paper question / physical page | Exam question, restated | Concepts from this lecture |
+Every retained MCQ below includes all printed alternatives. Generic CDF/PMF notation or a joint-table input alone does not determine the main-method assignment.
+
+##### 2021 — D032 Q3: Joint density of independent uniforms
+
+**Year/session:** **2021**; 2021-06-30. **Source:** [D032 Q3 p.3](<quizes/2021/20210630/20210630%20sol%20quiz1234.pdf>).
+
+**Paper question (transcribed; notation normalized):** Let X₁ and X₂ be two independent and identically distributed random variables having uniform distribution between 0 and 2, Xi~U(0,2), i=1,2. Then the value fX₁,X₂(0.2,0.3) of the joint probability density function in x₁=0.2 and x₂=0.3 is:
+
+| Original option / order | Printed alternative |
+| --- | --- |
+| 1 | 0.25 |
+| 2 | 0.06 |
+| 3 | 0.5 |
+| 4 | 0 |
+
+**Lecture:** [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) — joint/marginal/conditional laws or factorization.
+
+**Additional input:** [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>) supplies the uniform densities.
+
+**Numbering:** D032 Q3 means the third quiz page in the combined PDF. The original questionnaire card on page 3 displays “Domanda 1”; that restarted display label is preserved here as a note. Choice numbers above follow the printed order; no answer mark is supplied.
+
+##### 2024 — D086 Q1.2: Conditional distribution from a 2×2 table
+
+**Year/session:** **2024**; Exams 2023-2024/01 - January. **Source:** [D086 Q1.2 p.1](<quizes/2023-2024/01%20-%20January/Quiz%20Fontana%20-%20%20Solution.pdf>).
+
+**Paper question (transcribed; notation normalized):** The table shows the joint probability mass function of X and Y. The conditional distribution of Y given X=10 is:
+
+| X \ Y | 1 | 2 |
+| --- | --- | --- |
+| 10 | .2 | .3 |
+| 20 | .1 | .4 |
+
+| Original option / order | Printed alternative |
+| --- | --- |
+| A | 0.10, 0.15 |
+| B | 0.50, 0.50 |
+| C | 0.40, 0.60 |
+| D | 0.30, 0.70 |
+
+**Lecture:** [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) — joint/marginal/conditional laws or factorization.
+
+**Date conflict:** stored in the January 2024 folder, but the paper prints 04 September 2023. The folder-year/session bucket is retained, and chronological reuse is not inferred from that header.
+
+##### 2024 — D092 Q1.2: Marginal distribution from the familiar joint table
+
+**Year/session:** **2024**; Exams 2023-2024/02- February. **Source:** [D092 Q1.2 p.1](<quizes/2023-2024/02-%20February/Quiz%20-%20Fontana.pdf>).
+
+**Paper question (transcribed; notation normalized):** The table shows the joint probability mass function of X and Y. The marginal distribution of X is:
+
+| X \ Y | 1 | 2 |
+| --- | --- | --- |
+| 10 | .2 | .3 |
+| 20 | .1 | .4 |
+
+| Original option / order | Printed alternative |
+| --- | --- |
+| A | 0.10, 0.15 |
+| B | 0.50, 0.50 |
+| C | 0.40, 0.60 |
+| D | 0.30, 0.70 |
+
+**Lecture:** [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) — joint/marginal/conditional laws or factorization.
+
+##### 2024 — D098 QA1.2: Conditional Y given X=10, changed answer options
+
+**Year/session:** **2024**; Exams 2023-2024/03 - June. **Source:** [D098 QA1.2 p.1](<quizes/2023-2024/03%20-%20June/Quiz%20-%20Fontana.pdf>).
+
+**Paper question (transcribed; notation normalized):** The table shows the joint probability mass function of X and Y. The conditional distribution of Y given X=10 is:
+
+| X \ Y | 1 | 2 |
+| --- | --- | --- |
+| 10 | .2 | .3 |
+| 20 | .1 | .4 |
+
+| Original option / order | Printed alternative |
+| --- | --- |
+| A | 0.20, 0.30 |
+| B | 0.50, 0.50 |
+| C | 0.40, 0.60 |
+| D | 0.20, 0.10 |
+
+**Lecture:** [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) — joint/marginal/conditional laws or factorization.
+
+**Version/page:** this is version A on physical page 1. The old 2022 version B attached later in the same PDF is a different set of four questions and remains separately catalogued.
+
+##### 2024 — D104 Q1.2: Read one joint-table entry
+
+**Year/session:** **2024**; Exams 2023-2024/04 - september. **Source:** [D104 Q1.2 p.1](<quizes/2023-2024/04%20-%20september/Quiz%20Fontana.pdf>).
+
+**Paper question (transcribed; notation normalized):** The table shows the joint probability mass function of X and Y. The probability that X=0.1 and Y=0.1 is:
+
+| X \ Y | .1 | .2 |
+| --- | --- | --- |
+| .1 | .2 | .3 |
+| .2 | .1 | .4 |
+
+| Original option / order | Printed alternative |
+| --- | --- |
+| A | 0.01 |
+| B | 0.15 |
+| C | 0.1 |
+| D | 0.2 |
+
+**Lecture:** [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) — joint/marginal/conditional laws or factorization.
+
+##### 2025 — D123 Q3: Truth statements for changed joint-table probabilities
+
+**Year/session:** **2025**; 2025-09-01. **Source:** [D123 Q3 p.1](<quizes/2025/probability/250901_quiz.pdf>).
+
+**Paper question (transcribed; notation normalized):** A pair of random variables (X,Y) takes on the following values: (0,0) with probability 0.1, (0,1) with probability 0.4, (1,0) with probability 0.45 and (1,1) with the remaining probability. Which of the following statements is correct?
+
+| Original option / order | Printed alternative |
+| --- | --- |
+| 1 | E(X)=0.55 |
+| 2 | P(X=1∣Y=1)=1/4 |
+| 3 | X and Y are independent |
+| 4 | None of the other options is correct |
+
+**Lecture:** [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) — joint/marginal/conditional laws or factorization.
+
+**Mixed choices:** M5 covers the conditional/independence alternatives and M8 covers the expectation alternative. The changed probabilities and distractors are transcribed separately from D120.
+
+##### 2025 — D120 Q4: Truth statements about a two-by-two joint distribution
+
+**Year/session:** **2025**; Exams 2024-2025/01 January. **Source:** [D120 Q4 p.1](<quizes/2025/probability/250121_quiz_B.pdf>).
+
+**Paper question (transcribed; notation normalized):** A pair of random variables (X,Y) takes on the following values: (0,0) with probability 0.35, (0,1) with probability 0.05, (1,0) with probability 0.5 and (1,1) with the remaining probability. Which of the following statements is correct?
+
+| Original option / order | Printed alternative |
+| --- | --- |
+| 1 | E(X)=0.6 |
+| 2 | P(X=1∣Y=1)=1/2 |
+| 3 | X and Y are independent |
+| 4 | E(X)=1 |
+
+**Lecture:** [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) — joint/marginal/conditional laws or factorization.
+
+**Mixed choices:** the conditional distribution and independence choices directly test M5; the expectation choices additionally use M8. Both directly requested concepts remain visible.
+
+##### 2026 — D126 Q2: Conditional probability in a sparse three-by-three table
+
+**Year/session:** **2026**; 2026-09-15. **Source:** [D126 Q2 p.1](<quizes/2026/probability/260915_quiz.pdf>).
+
+**Paper question (transcribed; notation normalized):** Let U and V be random variables with the joint distribution given in the table. Calculate the conditional probability of U=−1 given V=1.
+
+| U \ V | 0 | 1 | 2 |
 | --- | --- | --- | --- |
-| **2021**; 2021-06-30 | [D032 Q3 p.3](<quizes/2021/20210630/20210630%20sol%20quiz1234.pdf>) | X1 and X2 are independent Uniform(0,2) variables. Evaluate their joint density at(0.2,0.3). | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2021**; 2021-09-15 | [D040 Q2 p.1](<quizes/2021/20210915/part2%20-%20quizzes%20and%20exercises%20-%20sols.pdf>) | An iid exponential sample with unknown rate λ has observed values(3,5). Write the likelihood function for λ. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2022**; 2022-06-17 | [D052 Q1 p.1](<quizes/2022/20220617/part%202%20ver%20A.pdf>) | X takes values 1–6. Even outcomes have probability(1−p)/6 each, and odd outcomes have probability(1+p)/6 each. Which proposed likelihood function for an iid sample is correct? | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2022**; 2022-09-12 | [D058 Q2 p.1](<quizes/2022/20220912/text%20exam%20part%202.pdf>) | An iid exponential sample with unknown rate λ has observed values(2,3,5). Write its likelihood function. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2023**; Exams 2022-2023/01 Exam January 24th | [D065 Q1 p.1](<quizes/2022-2023/01%20Exam%20January%2024th/Statistics%20-%20version%20A.pdf>) | An iid exponential sample with unknown rate λ has observations(7,13,10). Select the correct log-likelihood function. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2023**; Exams 2022-2023/01 Exam January 24th | [D066 Q1 p.1](<quizes/2022-2023/01%20Exam%20January%2024th/Statistics%20-%20version%20B.pdf>) | An iid exponential sample with unknown rate λ has observations(5,7,8). Select the correct log-likelihood function. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2024**; Exams 2023-2024/01 - January | [D086 Q1.2 p.1](<quizes/2023-2024/01%20-%20January/Quiz%20Fontana%20-%20%20Solution.pdf>) | The joint probabilities for X=10,20 and Y=1,2 have rows(0.2,0.3) and(0.1,0.4). Find the conditional distribution of Y given X=10. Distractors differ between sources. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2024**; Exams 2023-2024/02- February | [D092 Q1.2 p.1](<quizes/2023-2024/02-%20February/Quiz%20-%20Fontana.pdf>) | The joint probabilities for X=10,20 and Y=1,2 have rows(0.2,0.3) and(0.1,0.4). Find the marginal distribution of X. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2024**; Exams 2023-2024/03 - June | [D098 QA1.2 p.1](<quizes/2023-2024/03%20-%20June/Quiz%20-%20Fontana.pdf>) | The joint probabilities for X=10,20 and Y=1,2 have rows(0.2,0.3) and(0.1,0.4). Find the conditional distribution of Y given X=10. Distractors differ between sources. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2024**; Exams 2023-2024/04 - september | [D104 Q1.2 p.1](<quizes/2023-2024/04%20-%20september/Quiz%20Fontana.pdf>) | X and Y take values 0.1 and 0.2, and their joint table has rows(0.2,0.3) and(0.1,0.4). Find P(X=0.1,Y=0.1). | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2025**; 2025-09-01 | [D123 Q3 p.1](<quizes/2025/probability/250901_quiz.pdf>) | The joint law of(X,Y) on{0,1}² is P(0,0)=0.1, P(0,1)=0.4, P(1,0)=0.45 and P(1,1)=the remaining probability. Which proposed statement about E[X], P(X=1 given Y=1) or independence is correct? | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2025**; Exams 2024-2025/01 January | [D120 Q4 p.1](<quizes/2025/probability/250121_quiz_B.pdf>) | The joint law of(X,Y) on{0,1}² is P(0,0)=0.35, P(0,1)=0.05, P(1,0)=0.5 and P(1,1)=the remaining probability. Which proposed statement about E[X], P(X=1 given Y=1) or independence is correct? | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2026**; 2026-09-15 | [D126 Q2 p.1](<quizes/2026/probability/260915_quiz.pdf>) | U∈{−1,0,1}, V∈{0,1,2}. The only nonzero joint probabilities are P(U=−1,V=1)=9/25, P(U=0,V=0)=6/25, P(U=0,V=2)=6/25 and P(U=1,V=1)=4/25. Calculate P(U=−1 given V=1). | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| **2026**; 2026-09-15 | [D126 Q3 p.1](<quizes/2026/probability/260915_quiz.pdf>) | U∈{−1,0,1}, V∈{0,1,2}. The only nonzero joint probabilities are P(−1,1)=9/25, P(0,0)=6/25, P(0,2)=6/25 and P(1,1)=4/25. Calculate Cov(U,V). | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| −1 | 0 | 9/25 | 0 |
+| 0 | 6/25 | 0 | 6/25 |
+| 1 | 0 | 4/25 | 0 |
 
-#### Written exercise questions — shared data, subparts and years
+| Original option / order | Printed alternative |
+| --- | --- |
+| 1 | fU∣V(−1∣1)=9/13 |
+| 2 | fU∣V(−1∣1)=7/15 |
+| 3 | fU∣V(−1∣1)=6/23 |
+| 4 | fU∣V(−1∣1)=8/21 |
+| 5 | fU∣V(−1∣1)=2/3 |
+
+**Lecture:** [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) — joint/marginal/conditional laws or factorization.
+
+#### Written exercise questions — original requests, data and years
+
+Only directly requested joint, marginal, conditional or independence calculations are included. Shared data is restated from the paper; source tasks and tables are transcribed with normalized mathematical typography. Mixed inputs and derived applications are stated explicitly. Questions assigned elsewhere remain in the full catalogue and the relocation list.
 
 ##### 2020 — D002 E1: Calories in uniform crisp toasts
 
 **Year/session:** **2020**; 2020-02-03. **Source:** [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>). **Version/form:** A.
 
-**Shared question data and assumptions:** Independent toast calories U(32,36); compare one toast, two-toast sum and total of 75.
+**Shared data (checked against the paper):** Calories in one crisp toast follow U(32,36). Calorie values of different toasts are independent. Part (b) concerns two selected toasts; the one-toast uniform tail and 75-toast CLT tasks belong to their own lectures.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+**Method and additional input:** M5 p.12 gives joint-density integration and p.14 gives independent-density factorization; M10 pp.3–9 supplies the uniform densities. Integrating over the sum-threshold region is a derived application, not a standalone convolution formula printed in M5.
+
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2020 — [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) | Calculate the probability that the sum of two toast calorie values is below 66. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2020 — [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) | Two randomly selected crisp toasts are considered. What is the probability that the total calories of these 2 crisp toasts are less than 66? | T08 — [M5 pp.12–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
 
 ##### 2020 — D005 E2: Restaurant dinner costs and refund
 
 **Year/session:** **2020**; 2020-07-01. **Source:** [D005 E2(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>). **Version/form:** Not stated.
 
-**Shared question data and assumptions:** Joint meal-price table (rows/columns12,15,20): rows(.05,.05,.10),(.05,.10,.35),(0,.20,.10). Refund is |X−Y|; n=100 couples for final count.
+**Shared data (checked against the paper):** A restaurant offers fixed-price dinners costing \$12, \$15 and \$20. X is the man’s dinner cost and Y the woman’s dinner cost for a randomly selected couple. Use the supplied joint PMF below. Parts (d) and (e) ask for expectations (M8); part (f) is a 100-couple binomial count (M9).
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| X \ Y | 12 | 15 | 20 |
+| --- | --- | --- | --- |
+| 12 | .05 | .05 | .10 |
+| 15 | .05 | .10 | .35 |
+| 20 | 0 | .20 | .10 |
+
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2020 — [D005 E2(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Determine marginal PMFs of both dinner costs. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2020 — [D005 E2(b) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Calculate the probability that both dinner prices are at most15. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2020 — [D005 E2(c) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Check independence of dinner costs. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2020 — [D005 E2(d) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Calculate the expected total dinner cost. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2020 — [D005 E2(e) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Calculate the expected absolute-difference refund. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2020 — [D005 E2(f) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Calculate the probability that at least two of 100 couples spend 24 in total. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-
-##### 2021 — D030 Ea1: First discrete three-outcome estimation/GOF form
-
-**Year/session:** **2021**; 2021-02-23. **Source:** [D030 Ea1(a) p.3](<exercises/2021/20210223/sol%20Exam%20SMDS%202%20%20-%20part%20II.pdf>). **Version/form:** First printed form.
-
-**Shared question data and assumptions:** Support{1,2,3}; masses(1/3−theta,1/3+2theta,1/3−theta), theta∈[0,1/3]; counts 25,42,33. Prefix a identifies the first printed form, not a separate exam date.
-
-**Source clarification:** Two forms are printed for each Exercise 1 and Exercise 2. Prefixes a/b distinguish these forms; they are not assigned to unverified exam versions/dates.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2021 — [D030 Ea1(a) p.3](<exercises/2021/20210223/sol%20Exam%20SMDS%202%20%20-%20part%20II.pdf>) | Write the likelihood and point estimate from three-class counts. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-
-##### 2021 — D030 Eb1: Second discrete three-outcome estimation/GOF form
-
-**Year/session:** **2021**; 2021-02-23. **Source:** [D030 Eb1(a) p.3](<exercises/2021/20210223/sol%20Exam%20SMDS%202%20%20-%20part%20II.pdf>). **Version/form:** Second printed form.
-
-**Shared question data and assumptions:** Masses(1/4−theta,1/2+2theta,1/4−theta), theta∈[0,1/4]; counts 12,68,20; nulltheta0.
-
-**Source clarification:** Two forms are printed for each Exercise 1 and Exercise 2. Prefixes a/b distinguish these forms; they are not assigned to unverified exam versions/dates.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2021 — [D030 Eb1(a) p.3](<exercises/2021/20210223/sol%20Exam%20SMDS%202%20%20-%20part%20II.pdf>) | Determine changed-baseline multinomial likelihood and point estimate. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2020 — [D005 E2(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Compute the marginal pmf’s of X and Y. | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2020 — [D005 E2(b) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | What is the probability that the man’s and the woman’s dinner cost at most \$15 each? | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2020 — [D005 E2(c) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Are X and Y independent? Justify your answer. | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
 
 ##### 2021 — D039 E2: Airport coffee type and cup size
 
 **Year/session:** **2021**; 2021-09-15. **Source:** [D039 E2(a) p.1](<exercises/2021/20210915/part1%20es2%20set21%20sols.pdf>). **Version/form:** Not stated.
 
-**Shared question data and assumptions:** Joint cup table: regular small/medium/large=.14,.20,.26; decaf=.20,.10,.10. Ten purchasers in the final count.
+**Shared data (checked against the paper):** Select one purchaser of a single cup at an airport kiosk. Joint percentages of coffee type and cup size are in the table below. Part (a) asks for marginal probabilities. Part (b) is event conditioning (M3), and part (c) is a binomial count among ten purchasers (M9).
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Coffee type | Small | Medium | Large |
+| --- | --- | --- | --- |
+| Regular | 14% | 20% | 26% |
+| Decaf | 20% | 10% | 10% |
+
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2021 — [D039 E2(a) p.1](<exercises/2021/20210915/part1%20es2%20set21%20sols.pdf>) | Determine marginal probabilities of small cup and decaf. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2021 — [D039 E2(b) p.1](<exercises/2021/20210915/part1%20es2%20set21%20sols.pdf>) | If we learn that the selected individual purchased a small cup, what now is the probability that he/she chose decaf coffee, and how would you interpret this probability? | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2021 — [D039 E2(a) p.1](<exercises/2021/20210915/part1%20es2%20set21%20sols.pdf>) | What is the probability that the individual purchased a small cup? A cup of decaf coffee? | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
 
 ##### 2022 — D049 E2: Weights of two product parts
 
-**Year/session:** **2022**; 2022-02-21. **Source:** [D049 E2(a) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>). **Version/form:** A.
+**Year/session:** **2022**; 2022-02-21. **Source:** [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>). **Version/form:** A.
 
-**Shared question data and assumptions:** Joint table X∈{0,5,10},Y∈{0,5,10,15}; independent products for the final sampling question.
+**Shared data (checked against the paper):** A product has parts A and B. X is the weight of part A and Y the weight of part B. The source supplies the joint PMF below; it does not assume independence of X and Y within one product. Part (c) instead selects two independent products. Part (a), expected total weight, belongs to M8.
 
-**Source clarification:** Assays of one latent bottle should be independent conditional on substance status. Unqualified unconditional independence in the prose is not enough for the standard Bayes product calculation.
+| X \ Y | 0 | 5 | 10 | 15 |
+| --- | --- | --- | --- | --- |
+| 0 | .02 | .06 | .02 | .10 |
+| 5 | .04 | .15 | .20 | .10 |
+| 10 | .01 | .15 | .14 | .01 |
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+**Important assumption:** for (b), sum the supplied joint-table cells (or use its joint CDF on the diagonal). M7 p.3’s product formula assumes independent variables and cannot be substituted here. For (c), marginalize the part-A weight, then form the independent two-product joint law and aggregate equal sums. The numerical joint PMF is essential to these M5 methods.
+
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2022 — [D049 E2(a) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Calculate the expected total product weight. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2022 — [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Find the pMF of maximum part weight. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2022 — [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Determine exact law of the sum of two independent part-A weights. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2022 — [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Let XM=max(X,Y). What is the pmf of XM? Use the supplied dependent joint table; do not apply the independent-maximum product formula. | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2022 — [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Let X₁ and X₂ denote the weight of part A of two independently selected products. Determine the exact sampling distribution of X₁+X₂. | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
 
 ##### 2022 — D056 E2: Packet retransmission capped at ten attempts
 
 **Year/session:** **2022**; 2022-09-12. **Source:** [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>). **Version/form:** A.
 
-**Shared question data and assumptions:** Independent transmissions succeed with probabilityp. Retransmit until success, but stop after ten attempts; two independent packets in part 2.
+**Shared data (checked against the paper):** A digitized-speech packet is re-sent after an unsuccessful transmission, up to a maximum of ten transmissions. Successive transmission results are independent with success probability p. X counts transmissions for a packet. Part 1 derives the capped-geometric PMF (M9); part 2 concerns the total for two packets.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+**Method and additional input:** use the capped-geometric probabilities from M9 for each packet, then sum the relevant independent joint probabilities for the pairs with total four. This is a joint-law application of M5 pp.5,14, rather than a claim that M5 teaches the geometric family.
+
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2022 — [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Calculate the probability total attempts for two packets equals four. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2022 — [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Determine the probability p(X₁+X₂=4), i.e. the probability that the total number of transmissions required to send two packets is 4. | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
 
 ##### 2023 — D074 E2: Binary experiments and a conditional joint table
 
 **Year/session:** **2023**; Exams 2022-2023/03 Exam June 15. **Source:** [D074 E2(c) p.1](<exercises/2022-2023/03%20Exam%20June%2015/20230615%20sol.pdf>). **Version/form:** A.
 
-**Shared question data and assumptions:** Independent Bernoulli success.4 for n=100 first; finalpart changes to dependent X,Y with P(X1)=.1 and conditional probabilities.7/.2 for Y1.
+**Shared data (checked against the paper):** Part (c) changes to two non-independent binary experiments. X describes the first and Y the second. P(X=1)=0.1 and P(X=0)=0.9. For x=0, P(Y=1∣X=x)=0.7 and P(Y=0∣X=x)=0.3. For x=1, these probabilities are 0.2 and 0.8. The earlier binomial/normal-approximation tasks use a different experiment.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2023 — [D074 E2(c) p.1](<exercises/2022-2023/03%20Exam%20June%2015/20230615%20sol.pdf>) | Recover joint PMF from marginal and conditional probabilities. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2023 — [D074 E2(c) p.1](<exercises/2022-2023/03%20Exam%20June%2015/20230615%20sol.pdf>) | Given P(X=1)=0.1, P(X=0)=0.9, determine the joint probability mass function of X and Y. | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
 
 ##### 2024 — D090 E1: Smartphone sales and warranty uptake
 
 **Year/session:** **2024**; Exams 2023-2024/02- February. **Source:** [D090 E1(1) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>). **Version/form:** A.
 
-**Shared question data and assumptions:** Weekly sales X has probabilities (.10,.20,.30,.25,.15) at values 0–4. Each purchaser independently buys a warranty with probability.6, conditional on the number of sales.
+**Shared data (checked against the paper):** X is the number of smartphones sold in a week, with PMF values given below. Sixty percent of customers buying such a smartphone also buy an extended warranty. Y counts warranty purchasers. The binomial model for Y given X is an additional M9 input. Part 3 asks for the mean and variance of X (M8).
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| x | 0 | 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- | --- | --- |
+| pX(x) | .10 | .20 | .30 | .25 | .15 |
+
+**Added missing M5 subpart:** part 2 asks for probability on the diagonal X=Y of the joint model. It is included alongside part 1. M9 supplies the conditional binomial probabilities; M5 supplies the joint-event calculation.
+
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2024 — [D090 E1(1) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>) | Determine joint probability of four sales and two warranties. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2024 — [D090 E1(1) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>) | What is P(X=4, Y=2)? | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2024 — [D090 E1(2) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>) | Calculate P(X=Y). | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
 
 ##### 2025 — D124 E1: Sum and minimum of two independent standard uniforms
 
 **Year/session:** **2025**; 2025-summer (undated filename). **Source:** [D124 E1(5) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>). **Version/form:** Not stated.
 
-**Shared question data and assumptions:** Independent U,V~Uniform(0,1); let Z=U+V, and use threshold.75. The sixth task is explicitly bonus.
+**Shared data (checked against the paper):** U and V are independent Uniform[0,1] variables and Z=U+V. Part 5 asks for the conditional density given U=u; part 6 is the explicitly optional bonus density of Z. Minimum, moments, covariance and MGF parts remain with their own lectures.
 
-**Source clarification:** Filename supplies only an undated2025 summer label. The bonus convolution part is included. Zero errors in a random Poisson number of digits differs from zero errors in a fixed eight-digit name.
+**Method and coverage limit:** M5 pp.12–14 supplies continuous joint/conditional densities and factorization; M10 supplies the uniform laws. The sum-density/convolution setup is a derived application. M5 does not print a dedicated convolution formula, and M6 p.9 mentions vector extensions without deriving a general formula. The bonus part is explicitly retained.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2025 — [D124 E1(5) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Find the conditional density of Z=U+V given U=u. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2025 — [D124 E1(6.bonus) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Bonus: find the density of Z=U+V. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2025 — [D124 E1(5) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Find the conditional density of Z given U=u. | T08 — [M5 pp.12–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2025 — [D124 E1(6.bonus) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | (Bonus points, skip without penalty if you don’t have time.) Find the density of Z. | T08 — [M5 pp.12–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
 
 ##### 2026 — D125 E1: Sum, difference and squared difference of Bernoulli variables
 
 **Year/session:** **2026**; 2026-09-15. **Source:** [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>). **Version/form:** Not stated.
 
-**Shared question data and assumptions:** Independent X,Y~Bernoulli(.4). Define U=X−Y, V=X+Y and W=U²+1.
+**Shared data (checked against the paper):** X and Y are independent Bernoulli variables with success probability 0.4. Define U=X−Y, V=X+Y and W=U²+1. Parts 6 and 7 ask for the joint PMF and independence of U,V. These transformed variables need not inherit the independence of X,Y. The other labelled parts remain in M6/M8/M9.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+**Additional input:** M9 supplies the Bernoulli probabilities; M5 pp.5–10,14 supplies the joint table and independence check. All eight original labelled parts remain in the full catalogue, including the six assigned to other methods.
+
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2026 — [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the joint PMF of(U,V). | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
-| 2026 — [D125 E1(7) p.1](<exercises/2026/probability/260915_part2.pdf>) | Are U and V independent? Justify your answer. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2026 — [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the joint probability mass function of (U,V). | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2026 — [D125 E1(7) p.1](<exercises/2026/probability/260915_part2.pdf>) | Are U and V independent? Justify your answer. | T08 — [M5 pp.5–10,13–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
 
 ##### 2026 — D125 E2: Exponential computation time and token affordability
 
 **Year/session:** **2026**; 2026-09-15. **Source:** [D125 E2(4) p.1](<exercises/2026/probability/260915_part2.pdf>). **Version/form:** Not stated.
 
-**Shared question data and assumptions:** T~Exponential(rate 3/2); allocation1.2 tokens, cost.1+T². The final task uses independent budget B~Uniform(0,2).
+**Shared data (checked against the paper):** T is exponentially distributed with rate λ=3/2 and the cost of one answer is C=0.1+T². The fixed budget of 1.2 in earlier parts is replaced, in part 4, by B~Uniform[0,2], independent of T. The required event is that B is sufficient for the cost C.
 
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
+**Additional input:** M10 supplies uniform and exponential densities; M5 p.12 supplies joint integration for the budget/cost event. A fixed-budget question needs only one random variable; this random-budget part requires the joint law.
+
+| Year / original subpart / source page | Source requested task (transcribed; notation normalized) | Method from this lecture / physical slide pages |
 | --- | --- | --- |
-| 2026 — [D125 E2(4) p.1](<exercises/2026/probability/260915_part2.pdf>) | With independent budget B~Uniform(0,2), calculate the probability of affording at least one answer. A correctly set-up unevaluated formula suffices. | T08 — [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+| 2026 — [D125 E2(4) p.1](<exercises/2026/probability/260915_part2.pdf>) | Suppose instead that the initial token allocation B is uniformly distributed on [0,2], independently of T. Calculate the probability that the user can afford at least one answer. To receive full marks, you do not need to evaluate the final numerical value, but you must set up a formula from which it can be calculated. | T08 — [M5 pp.12–14](<../Bibbona/empty%20slides/MMCS5.pdf>) |
+
+
 
 ### M6 — Transformations of random variables
 
@@ -966,12 +999,12 @@ Source: [Bibbona/empty slides/MMCS6.pdf](<../Bibbona/empty%20slides/MMCS6.pdf>);
 
 - **T09 — Transformations of random variables**: Map support; use preimages/CDFs; handle increasing, decreasing, and multiple-branch transformations.
 
-**Exam connection totals:** **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026. **11 exercises / 20 subparts**; 9 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026.
+**Exam connection totals:** **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026. **10 exercises / 17 subparts**; 8 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026.
 
 | Tested concept | Physical lecture pages | MCQ occurrence / session / year counts | Written occurrence / session / year counts |
 | --- | --- | --- | --- |
-| G06 — Construct a density matching selected CDF values | [M6 pp.4–10](<../Bibbona/empty%20slides/MMCS6.pdf>) | **0 MCQs**; 0 sessions; **0 years** — no catalogue occurrence | **1 exercise / 1 subpart**; 1 session; **1 year**: 2025 |
-| T09 — Transformations of random variables | [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) | **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026 | **11 exercises / 19 subparts**; 9 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026 |
+
+| T09 — Transformations of random variables | [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) | **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026 | **10 exercises / 17 subparts**; 8 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026 |
 
 #### MCQs asked in the exam papers — question stems and years
 
@@ -993,21 +1026,11 @@ Source: [Bibbona/empty slides/MMCS6.pdf](<../Bibbona/empty%20slides/MMCS6.pdf>);
 
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
-| 2020 — [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) | Calculate the probability that the sum of two toast calorie values is below 66. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
-
-##### 2020 — D005 E2: Restaurant dinner costs and refund
-
-**Year/session:** **2020**; 2020-07-01. **Source:** [D005 E2(e) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>). **Version/form:** Not stated.
-
-**Shared question data and assumptions:** Joint meal-price table (rows/columns12,15,20): rows(.05,.05,.10),(.05,.10,.35),(0,.20,.10). Refund is |X−Y|; n=100 couples for final count.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2020 — [D005 E2(e) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Calculate the expected absolute-difference refund. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
+| 2020 — [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) | Two randomly selected crisp toasts are considered. What is the probability that the total calories of these 2 crisp toasts are less than 66? | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
 
 ##### 2022 — D049 E2: Weights of two product parts
 
-**Year/session:** **2022**; 2022-02-21. **Source:** [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>). **Version/form:** A.
+**Year/session:** **2022**; 2022-02-21. **Source:** [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>). **Version/form:** A.
 
 **Shared question data and assumptions:** Joint table X∈{0,5,10},Y∈{0,5,10,15}; independent products for the final sampling question.
 
@@ -1015,8 +1038,7 @@ Source: [Bibbona/empty slides/MMCS6.pdf](<../Bibbona/empty%20slides/MMCS6.pdf>);
 
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
-| 2022 — [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Find the pMF of maximum part weight. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
-| 2022 — [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Determine exact law of the sum of two independent part-A weights. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
+| 2022 — [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Let X₁ and X₂ denote the weight of part A of two independently selected products. Determine the exact sampling distribution of X₁+X₂. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
 
 ##### 2022 — D056 E2: Packet retransmission capped at ten attempts
 
@@ -1026,7 +1048,7 @@ Source: [Bibbona/empty slides/MMCS6.pdf](<../Bibbona/empty%20slides/MMCS6.pdf>);
 
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
-| 2022 — [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Calculate the probability total attempts for two packets equals four. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
+| 2022 — [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Determine the probability p(X₁+X₂=4), i.e. the probability that the total number of transmissions required to send two packets is 4. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
 
 ##### 2024 — D097 E1: Uniform endpoint likelihood and mean-estimator properties
 
@@ -1050,8 +1072,8 @@ Source: [Bibbona/empty slides/MMCS6.pdf](<../Bibbona/empty%20slides/MMCS6.pdf>);
 
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
-| 2025 — [D124 E1(5) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Find the conditional density of Z=U+V given U=u. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
-| 2025 — [D124 E1(6.bonus) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Bonus: find the density of Z=U+V. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
+| 2025 — [D124 E1(5) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Find the conditional density of Z given U=u. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
+| 2025 — [D124 E1(6.bonus) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | (Bonus points, skip without penalty if you don’t have time.) Find the density of Z. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
 
 ##### 2025 — D119 E2: Asymmetric three-point PMF, transformation and a limit
 
@@ -1064,7 +1086,6 @@ Source: [Bibbona/empty slides/MMCS6.pdf](<../Bibbona/empty%20slides/MMCS6.pdf>);
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
 | 2025 — [D119 E2(4) p.1](<exercises/2025/probability/250121_part2_B.pdf>) | For Y=exp(X²), find the probability mass function and plot its distribution function. The source calls this a density despite the variable being discrete. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
-| 2025 — [D119 E2(5) p.1](<exercises/2025/probability/250121_part2_B.pdf>) | Construct a continuous density fZ whose CDF satisfies FZ(−1)=FX(−1), FZ(0)=FX(0) and FZ(1)=FX(1). There are infinitely many possible constructions. | G06 — [M6 pp.4–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
 
 ##### 2025 — D121 E1: Linear density with lower endpoint one
 
@@ -1103,7 +1124,7 @@ Source: [Bibbona/empty slides/MMCS6.pdf](<../Bibbona/empty%20slides/MMCS6.pdf>);
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
 | 2026 — [D125 E1(3) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the PMF and CDF of U=X−Y. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
-| 2026 — [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the joint PMF of(U,V). | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
+| 2026 — [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the joint probability mass function of (U,V). | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
 | 2026 — [D125 E1(8) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the PMF and CDF of W=U²+1. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
 
 ##### 2026 — D125 E2: Exponential computation time and token affordability
@@ -1116,6 +1137,8 @@ Source: [Bibbona/empty slides/MMCS6.pdf](<../Bibbona/empty%20slides/MMCS6.pdf>);
 | --- | --- | --- |
 | 2026 — [D125 E2(3) p.1](<exercises/2026/probability/260915_part2.pdf>) | With cost C=0.1+T² and fixed allocation1.2, calculate the probability of affording at least one answer. | T09 — [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>) |
 
+
+
 ### M7 — Minima, maxima and order statistics
 
 Source: [Bibbona/empty slides/MMCS7.pdf](<../Bibbona/empty%20slides/MMCS7.pdf>); 5 physical pages. Core lecture deck.
@@ -1124,11 +1147,11 @@ Source: [Bibbona/empty slides/MMCS7.pdf](<../Bibbona/empty%20slides/MMCS7.pdf>);
 
 - **T10 — Minima, maxima, order statistics**: Use products of CDFs for maxima and survival functions for minima; understand order-statistic densities.
 
-**Exam connection totals:** **2 MCQs**; 1 session; **1 year**: 2023. **4 exercises / 4 subparts**; 4 sessions; **3 years**: 2020, 2022, 2025.
+**Exam connection totals:** **2 MCQs**; 1 session; **1 year**: 2023. **3 exercises / 3 subparts**; 3 sessions; **2 years**: 2020, 2025.
 
 | Tested concept | Physical lecture pages | MCQ occurrence / session / year counts | Written occurrence / session / year counts |
 | --- | --- | --- | --- |
-| T10 — Minima, maxima and order statistics | [M7 pp.2–4](<../Bibbona/empty%20slides/MMCS7.pdf>) | **2 MCQs**; 1 session; **1 year**: 2023 | **4 exercises / 4 subparts**; 4 sessions; **3 years**: 2020, 2022, 2025 |
+| T10 — Minima, maxima and order statistics | [M7 pp.2–4](<../Bibbona/empty%20slides/MMCS7.pdf>) | **2 MCQs**; 1 session; **1 year**: 2023 | **3 exercises / 3 subparts**; 3 sessions; **2 years**: 2020, 2025 |
 
 #### MCQs asked in the exam papers — question stems and years
 
@@ -1148,18 +1171,6 @@ Source: [Bibbona/empty slides/MMCS7.pdf](<../Bibbona/empty%20slides/MMCS7.pdf>);
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
 | 2020 — [D003 E1(a) p.1](<exercises/2020/20200217/02%20Exercises%20part%20I.pdf>) | Calculate the probability that all ten components fail before time t. | T10 — [M7 pp.2–4](<../Bibbona/empty%20slides/MMCS7.pdf>) |
-
-##### 2022 — D049 E2: Weights of two product parts
-
-**Year/session:** **2022**; 2022-02-21. **Source:** [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>). **Version/form:** A.
-
-**Shared question data and assumptions:** Joint table X∈{0,5,10},Y∈{0,5,10,15}; independent products for the final sampling question.
-
-**Source clarification:** Assays of one latent bottle should be independent conditional on substance status. Unqualified unconditional independence in the prose is not enough for the standard Bayes product calculation.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2022 — [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Find the pMF of maximum part weight. | T10 — [M7 pp.2–4](<../Bibbona/empty%20slides/MMCS7.pdf>) |
 
 ##### 2025 — D124 E1: Sum and minimum of two independent standard uniforms
 
@@ -1184,6 +1195,8 @@ Source: [Bibbona/empty slides/MMCS7.pdf](<../Bibbona/empty%20slides/MMCS7.pdf>);
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
 | 2025 — [D121 E2(4) p.1](<exercises/2025/probability/250207_part2.pdf>) | Calculate P(max(A,B)>35), stating any required independence assumption. | T10 — [M7 pp.2–4](<../Bibbona/empty%20slides/MMCS7.pdf>) |
+
+
 
 ### M8 — Expectation, variance, covariance and MGFs
 
@@ -1760,6 +1773,7 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | --- | --- | --- |
 | 2026 — [D115 E2(1) p.4](<exercises/2025-2026/statistics/FEb/Esercizi_modified.pdf>) | Calculate the standard errors of two regression coefficients. **Remaining theory gap:** S17 — Linear regression, simple/multiple, and coefficient inference (Missing lecture). | T12 — [M8 pp.14–22,25–26](<../Bibbona/empty%20slides/MMCS8.pdf>) |
 
+
 ### M9 — Discrete probability families
 
 Source: [Bibbona/empty slides/MMCS9.pdf](<../Bibbona/empty%20slides/MMCS9.pdf>); 25 physical pages. Core lecture deck.
@@ -2084,7 +2098,7 @@ Source: [Bibbona/empty slides/MMCS9.pdf](<../Bibbona/empty%20slides/MMCS9.pdf>);
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
 | 2022 — [D056 E2(1) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Find the pMF of a capped geometric transmission count. | T16 — [M9 pp.15–19](<../Bibbona/empty%20slides/MMCS9.pdf>) |
-| 2022 — [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Calculate the probability total attempts for two packets equals four. | T16 — [M9 pp.15–19](<../Bibbona/empty%20slides/MMCS9.pdf>) |
+| 2022 — [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Determine the probability p(X₁+X₂=4), i.e. the probability that the total number of transmissions required to send two packets is 4. | T16 — [M9 pp.15–19](<../Bibbona/empty%20slides/MMCS9.pdf>) |
 
 ##### 2022 — D058 E2: Dissatisfied restaurant customers
 
@@ -2278,8 +2292,8 @@ Source: [Bibbona/empty slides/MMCS9.pdf](<../Bibbona/empty%20slides/MMCS9.pdf>);
 
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
-| 2024 — [D090 E1(1) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>) | Determine joint probability of four sales and two warranties. | T15 — [M9 pp.3–14](<../Bibbona/empty%20slides/MMCS9.pdf>) |
-| 2024 — [D090 E1(2) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>) | Calculate the probability all purchasers buy a warranty. | T15 — [M9 pp.3–14](<../Bibbona/empty%20slides/MMCS9.pdf>) |
+| 2024 — [D090 E1(1) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>) | What is P(X=4, Y=2)? | T15 — [M9 pp.3–14](<../Bibbona/empty%20slides/MMCS9.pdf>) |
+| 2024 — [D090 E1(2) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>) | Calculate P(X=Y). | T15 — [M9 pp.3–14](<../Bibbona/empty%20slides/MMCS9.pdf>) |
 
 ##### 2024 — D090 E2: Journal submissions: document format and paper length
 
@@ -2395,6 +2409,7 @@ Source: [Bibbona/empty slides/MMCS9.pdf](<../Bibbona/empty%20slides/MMCS9.pdf>);
 | 2026 — [D125 E1(3) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the PMF and CDF of U=X−Y. | T15 — [M9 pp.3–14](<../Bibbona/empty%20slides/MMCS9.pdf>) |
 | 2026 — [D125 E1(5) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the MGF of U and use it to check the mean and variance. | T14 — [M9 pp.4,13–14,17–18,21–23](<../Bibbona/empty%20slides/MMCS9.pdf>); T15 — [M9 pp.3–14](<../Bibbona/empty%20slides/MMCS9.pdf>) |
 
+
 ### M10 — Continuous probability families
 
 Source: [Bibbona/empty slides/MMCS10.pdf](<../Bibbona/empty%20slides/MMCS10.pdf>); 29 physical pages. Core lecture deck.
@@ -2411,14 +2426,14 @@ Source: [Bibbona/empty slides/MMCS10.pdf](<../Bibbona/empty%20slides/MMCS10.pdf>
 
 - **T27 — Chi-square, Student t, noncentral t and F**: Degrees of freedom, ratio constructions, moments and tail quantiles.
 
-**Exam connection totals:** **62 MCQs**; 23 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026. **50 exercises / 114 subparts**; 25 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+**Exam connection totals:** **62 MCQs**; 23 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026. **49 exercises / 112 subparts**; 25 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
 
 | Tested concept | Physical lecture pages | MCQ occurrence / session / year counts | Written occurrence / session / year counts |
 | --- | --- | --- | --- |
 | E02 — Continuous uniform family formulas | [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>) | **11 MCQs**; 10 sessions; **4 years**: 2021, 2023, 2024, 2025 | **4 exercises / 16 subparts**; 4 sessions; **4 years**: 2020, 2024, 2025, 2026 |
 | E03 — Normal probabilities, standardization and normal-sum laws | [M10 pp.10–17](<../Bibbona/empty%20slides/MMCS10.pdf>) | **36 MCQs**; 20 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | **25 exercises / 39 subparts**; 16 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 | E04 — Exponential family moments and memorylessness | [M10 pp.18–21](<../Bibbona/empty%20slides/MMCS10.pdf>) | **12 MCQs**; 8 sessions; **6 years**: 2020, 2021, 2022, 2023, 2025, 2026 | **12 exercises / 36 subparts**; 10 sessions; **5 years**: 2020, 2023, 2024, 2025, 2026 |
-| T09 — Transformations of random variables | [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) | **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026 | **11 exercises / 19 subparts**; 9 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026 |
+| T09 — Transformations of random variables | [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) | **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026 | **10 exercises / 17 subparts**; 8 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026 |
 | T14 — Moment generating functions and moment derivatives | [M10 pp.7,15,21,25–26](<../Bibbona/empty%20slides/MMCS10.pdf>) | **0 MCQs**; 0 sessions; **0 years** — no catalogue occurrence | **2 exercises / 2 subparts**; 2 sessions; **2 years**: 2025, 2026 |
 | T22 — Gamma/beta families and reciprocal gamma moments | [M10 pp.25–28](<../Bibbona/empty%20slides/MMCS10.pdf>) | **0 MCQs**; 0 sessions; **0 years** — no catalogue occurrence | **7 exercises / 13 subparts**; 5 sessions; **3 years**: 2023, 2025, 2026 |
 
@@ -2502,7 +2517,7 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
 | 2020 — [D002 E1(a) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) | Calculate the probability that one toast exceeds 35 calories. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>) |
-| 2020 — [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) | Calculate the probability that the sum of two toast calorie values is below 66. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>); T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
+| 2020 — [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) | Two randomly selected crisp toasts are considered. What is the probability that the total calories of these 2 crisp toasts are less than 66? | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>); T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2020 — [D002 E1(c) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) | Determine approximate tail for 75-toast total above 2580. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 
 ##### 2020 — D003 E1: Failures of exponential components
@@ -2516,16 +2531,6 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | 2020 — [D003 E1(a) p.1](<exercises/2020/20200217/02%20Exercises%20part%20I.pdf>) | Calculate the probability that all ten components fail before time t. | E04 — [M10 pp.18–21](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2020 — [D003 E1(b) p.1](<exercises/2020/20200217/02%20Exercises%20part%20I.pdf>) | Calculate the probability that exactly k of the ten components fail before t. | E04 — [M10 pp.18–21](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2020 — [D003 E1(c) p.1](<exercises/2020/20200217/02%20Exercises%20part%20I.pdf>) | Calculate the probability of exactly five failures before t when one component has a different rate. | E04 — [M10 pp.18–21](<../Bibbona/empty%20slides/MMCS10.pdf>) |
-
-##### 2020 — D005 E2: Restaurant dinner costs and refund
-
-**Year/session:** **2020**; 2020-07-01. **Source:** [D005 E2(e) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>). **Version/form:** Not stated.
-
-**Shared question data and assumptions:** Joint meal-price table (rows/columns12,15,20): rows(.05,.05,.10),(.05,.10,.35),(0,.20,.10). Refund is |X−Y|; n=100 couples for final count.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2020 — [D005 E2(e) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) | Calculate the expected absolute-difference refund. | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 
 ##### 2020 — D006 E1: Fertilizer weights: density and shifted exponentials
 
@@ -2623,7 +2628,7 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 
 ##### 2022 — D049 E2: Weights of two product parts
 
-**Year/session:** **2022**; 2022-02-21. **Source:** [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>). **Version/form:** A.
+**Year/session:** **2022**; 2022-02-21. **Source:** [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>). **Version/form:** A.
 
 **Shared question data and assumptions:** Joint table X∈{0,5,10},Y∈{0,5,10,15}; independent products for the final sampling question.
 
@@ -2631,8 +2636,7 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
-| 2022 — [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Find the pMF of maximum part weight. | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
-| 2022 — [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Determine exact law of the sum of two independent part-A weights. | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
+| 2022 — [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Let X₁ and X₂ denote the weight of part A of two independently selected products. Determine the exact sampling distribution of X₁+X₂. | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 
 ##### 2022 — D053 E2: Infer a normal vehicle-speed distribution
 
@@ -2668,7 +2672,7 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
-| 2022 — [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Calculate the probability total attempts for two packets equals four. | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
+| 2022 — [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) | Determine the probability p(X₁+X₂=4), i.e. the probability that the total number of transmissions required to send two packets is 4. | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 
 ##### 2023 — D061 E1: Normal-gated mixture of exponential lifetimes
 
@@ -2928,8 +2932,8 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | 2025 — [D124 E1(2) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | For M=min(U,V), calculate P(M<0.75) and find the density of M. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2025 — [D124 E1(3) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | For Z=U+V, calculate its mean, second raw moment and variance. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2025 — [D124 E1(4) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Calculate Cov(Z,U), where Z=U+V. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>) |
-| 2025 — [D124 E1(5) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Find the conditional density of Z=U+V given U=u. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>); T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
-| 2025 — [D124 E1(6.bonus) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Bonus: find the density of Z=U+V. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>); T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
+| 2025 — [D124 E1(5) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Find the conditional density of Z given U=u. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>); T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
+| 2025 — [D124 E1(6.bonus) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | (Bonus points, skip without penalty if you don’t have time.) Find the density of Z. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>); T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2025 — [D124 E1(7) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) | Find the moment generating function of Z=U+V. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>); T14 — [M10 pp.7,15,21,25–26](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 
 ##### 2025 — D119 E1: Chemical reaction duration and random repeat probability
@@ -3063,7 +3067,7 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | --- | --- | --- |
 | 2026 — [D125 E1(3) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the PMF and CDF of U=X−Y. | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2026 — [D125 E1(5) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the MGF of U and use it to check the mean and variance. | T14 — [M10 pp.7,15,21,25–26](<../Bibbona/empty%20slides/MMCS10.pdf>) |
-| 2026 — [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the joint PMF of(U,V). | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
+| 2026 — [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the joint probability mass function of (U,V). | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2026 — [D125 E1(8) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate the PMF and CDF of W=U²+1. | T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 
 ##### 2026 — D125 E2: Exponential computation time and token affordability
@@ -3077,7 +3081,7 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | 2026 — [D125 E2(1) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate E[T], Var(T) and P(T<1). | E04 — [M10 pp.18–21](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2026 — [D125 E2(2) p.1](<exercises/2026/probability/260915_part2.pdf>) | Calculate P(T<1 given T>0.5). | E04 — [M10 pp.18–21](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 | 2026 — [D125 E2(3) p.1](<exercises/2026/probability/260915_part2.pdf>) | With cost C=0.1+T² and fixed allocation1.2, calculate the probability of affording at least one answer. | E04 — [M10 pp.18–21](<../Bibbona/empty%20slides/MMCS10.pdf>); T09 — [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
-| 2026 — [D125 E2(4) p.1](<exercises/2026/probability/260915_part2.pdf>) | With independent budget B~Uniform(0,2), calculate the probability of affording at least one answer. A correctly set-up unevaluated formula suffices. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>); E04 — [M10 pp.18–21](<../Bibbona/empty%20slides/MMCS10.pdf>) |
+| 2026 — [D125 E2(4) p.1](<exercises/2026/probability/260915_part2.pdf>) | Suppose instead that the initial token allocation B is uniformly distributed on [0,2], independently of T. Calculate the probability that the user can afford at least one answer. To receive full marks, you do not need to evaluate the final numerical value, but you must set up a formula from which it can be calculated. | E02 — [M10 pp.3–9](<../Bibbona/empty%20slides/MMCS10.pdf>); E04 — [M10 pp.18–21](<../Bibbona/empty%20slides/MMCS10.pdf>) |
 
 ##### 2026 — D115 E1: Exponential mean estimation and an approximate test
 
@@ -3120,6 +3124,8 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
 | 2026 — [D117 E2(4) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Determine known-variance sample size for interval width. | E03 — [M10 pp.10–17](<../Bibbona/empty%20slides/MMCS10.pdf>) |
+
+
 
 ### M11 — Quantiles, convergence, LLN and CLT
 
@@ -3346,6 +3352,7 @@ CLT practice also appears in MC pp.27–28, and transformed asymptotic laws use 
 | Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
 | --- | --- | --- |
 | 2026 — [D115 E1(4) p.1](<exercises/2025-2026/statistics/FEb/Esercizi_modified.pdf>) | Determine cLT-based one-sided test of the exponential mean. | S03 — [M11 pp.33–37](<../Bibbona/empty%20slides/MMCS11.pdf>) |
+
 
 ### D — Distributions: Gaussian vectors, chi-square, t and F
 
@@ -3743,6 +3750,7 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | --- | --- | --- |
 | 2026 — [D117 E2(4) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Determine known-variance sample size for interval width. | E03 — [D pp.3–4](<../Mastrantonio/slides/Distributions.pdf>) |
 
+
 ### SS — Sample statistics, sampling laws and delta method
 
 Source: [Mastrantonio/slides/Sample statistics.pdf](<../Mastrantonio/slides/Sample%20statistics.pdf>); 19 physical pages. Core lecture deck.
@@ -3759,13 +3767,13 @@ Source: [Mastrantonio/slides/Sample statistics.pdf](<../Mastrantonio/slides/Samp
 
 - **T40 — Inference for two samples**: Known-variance Z, equal-variance pooled t, and variance-ratio F; check pairing versus independence.
 
-**Exam connection totals:** **15 MCQs**; 11 sessions; **6 years**: 2020, 2021, 2022, 2023, 2025, 2026. **21 exercises / 46 subparts**; 18 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+**Exam connection totals:** **15 MCQs**; 11 sessions; **6 years**: 2020, 2021, 2022, 2023, 2025, 2026. **20 exercises / 45 subparts**; 18 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
 
 | Tested concept | Physical lecture pages | MCQ occurrence / session / year counts | Written occurrence / session / year counts |
 | --- | --- | --- | --- |
 | S08 — Normal-mean confidence intervals and Student-t sampling | [SS pp.11–12](<../Mastrantonio/slides/Sample%20statistics.pdf>) | **11 MCQs**; 9 sessions; **6 years**: 2020, 2021, 2022, 2023, 2025, 2026 | **15 exercises / 36 subparts**; 13 sessions; **6 years**: 2021, 2022, 2023, 2024, 2025, 2026 |
 | S09 — Chi-square confidence interval for normal variance | [SS pp.11–12](<../Mastrantonio/slides/Sample%20statistics.pdf>) | **2 MCQs**; 2 sessions; **2 years**: 2021, 2022 | **2 exercises / 2 subparts**; 2 sessions; **2 years**: 2023, 2024 |
-| T10 — Minima, maxima and order statistics | [SS pp.16–17](<../Mastrantonio/slides/Sample%20statistics.pdf>) | **2 MCQs**; 1 session; **1 year**: 2023 | **4 exercises / 4 subparts**; 4 sessions; **3 years**: 2020, 2022, 2025 |
+| T10 — Minima, maxima and order statistics | [SS pp.16–17](<../Mastrantonio/slides/Sample%20statistics.pdf>) | **2 MCQs**; 1 session; **1 year**: 2023 | **3 exercises / 3 subparts**; 3 sessions; **2 years**: 2020, 2025 |
 | T30 — Delta method for transformed asymptotically normal estimators | [SS pp.18](<../Mastrantonio/slides/Sample%20statistics.pdf>) | **0 MCQs**; 0 sessions; **0 years** — no catalogue occurrence | **1 exercise / 2 subparts**; 1 session; **1 year**: 2020 |
 | T40 — Two-sample normal inference | [SS pp.13–14](<../Mastrantonio/slides/Sample%20statistics.pdf>) | **0 MCQs**; 0 sessions; **0 years** — no catalogue occurrence | **1 exercise / 3 subparts**; 1 session; **1 year**: 2021 |
 
@@ -3864,18 +3872,6 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | --- | --- | --- |
 | 2022 — [D045 E2(a) p.2](<exercises/2022/20220131/20220131part%202.pdf>) | Determine unknown-variance normal mean confidence interval. | S08 — [SS pp.11–12](<../Mastrantonio/slides/Sample%20statistics.pdf>) |
 | 2022 — [D045 E2(b) p.2](<exercises/2022/20220131/20220131part%202.pdf>) | Determine two-sided t test of mean imperfections. | S08 — [SS pp.11–12](<../Mastrantonio/slides/Sample%20statistics.pdf>) |
-
-##### 2022 — D049 E2: Weights of two product parts
-
-**Year/session:** **2022**; 2022-02-21. **Source:** [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>). **Version/form:** A.
-
-**Shared question data and assumptions:** Joint table X∈{0,5,10},Y∈{0,5,10,15}; independent products for the final sampling question.
-
-**Source clarification:** Assays of one latent bottle should be independent conditional on substance status. Unqualified unconditional independence in the prose is not enough for the standard Bayes product calculation.
-
-| Year / original subpart / source page | Exam question / requested task, restated | Concepts from this lecture |
-| --- | --- | --- |
-| 2022 — [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) | Find the pMF of maximum part weight. | T10 — [SS pp.16–17](<../Mastrantonio/slides/Sample%20statistics.pdf>) |
 
 ##### 2022 — D050 E2: Mean volume from a vending machine
 
@@ -4059,6 +4055,8 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | 2026 — [D117 E2(2) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Determine two-sided t test of mean 20. | S08 — [SS pp.11–12](<../Mastrantonio/slides/Sample%20statistics.pdf>) |
 | 2026 — [D117 E2(3) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Calculate the p-value of the mean test. | S08 — [SS pp.11–12](<../Mastrantonio/slides/Sample%20statistics.pdf>) |
 | 2026 — [D117 E2(4) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Determine known-variance sample size for interval width. | S08 — [SS pp.11–12](<../Mastrantonio/slides/Sample%20statistics.pdf>) |
+
+
 
 ### PE — Point estimation, bias, MSE and Fisher information
 
@@ -4498,6 +4496,7 @@ Source: [Mastrantonio/slides/Point Estimate.pdf](<../Mastrantonio/slides/Point%2
 | 2026 — [D117 E1(2) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Determine gamma rate MLE. | S04 — [PE pp.14–31](<../Mastrantonio/slides/Point%20Estimate.pdf>) |
 | 2026 — [D117 E1(3) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Calculate the bias of the gamma rate MLE. | S06 — [PE pp.32–40](<../Mastrantonio/slides/Point%20Estimate.pdf>) |
 | 2026 — [D117 E1(4) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Calculate the bias of the second reciprocal-mean estimator. | S06 — [PE pp.32–40](<../Mastrantonio/slides/Point%20Estimate.pdf>) |
+
 
 ### HT — Hypothesis tests, p-values and confidence intervals
 
@@ -4978,6 +4977,7 @@ For prerequisite links to topics that still have missing/partial theory, see sec
 | 2026 — [D117 E2(3) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Calculate the p-value of the mean test. | S12 — [HT pp.52–55](<../Mastrantonio/slides/hypothesis%20testing.pdf>); S08 — [HT pp.42–43,56–64](<../Mastrantonio/slides/hypothesis%20testing.pdf>) |
 | 2026 — [D117 E2(4) p.1](<exercises/2025-2026/statistics/January/Esercizi_modified.pdf>) | Determine known-variance sample size for interval width. | S08 — [HT pp.42–43,56–64](<../Mastrantonio/slides/hypothesis%20testing.pdf>) |
 
+
 ### MC — Monte Carlo methods
 
 Source: [Mastrantonio/slides/monte carlo short.pdf](<../Mastrantonio/slides/monte%20carlo%20short.pdf>); 33 physical pages. Core lecture deck.
@@ -5012,6 +5012,7 @@ Other overlapping recaps: LLN p.7, empirical CDFs pp.16–19, inverse-transform 
 
 No written exercise subpart is mapped to this lecture in the reviewed catalogue.
 
+
 ### October9 — October 9 computational class: simulation and integration
 
 Source: [Mastrantonio/classes/october 9.pdf](<../Mastrantonio/classes/october%209.pdf>); 7 physical pages. Computational class supplement.
@@ -5035,6 +5036,7 @@ Source: [Mastrantonio/classes/october 9.pdf](<../Mastrantonio/classes/october%20
 #### Written exercise questions — shared data, subparts and years
 
 No written exercise subpart is mapped to this lecture in the reviewed catalogue.
+
 
 ## 4. Exam topics with missing or partial lecture theory
 
@@ -5227,7 +5229,7 @@ All catalogued questions have identifiable subjects. The detailed guides retain 
 
 ## 5. All tested topics: year-by-year comparison
 
-Each year cell is **MCQ occurrences / written subpart occurrences**. A dash means neither format has a tagged occurrence. The “written parents” column counts distinct exercise occurrences, so it is usually smaller than the subpart count. The two added T10 tags for D069 Q2 and D072 Q2 make the explicit sample-maximum/endpoint-estimation connection visible; original guide files are unchanged.
+Each year cell is **MCQ occurrences / written subpart occurrences**. A dash means neither format has a tagged occurrence. The “written parents” column counts distinct exercise occurrences, so it is usually smaller than the subpart count. The two added T10 tags for D069 Q2 and D072 Q2 make the explicit sample-maximum/endpoint-estimation connection visible; the established code crosswalk is preserved.
 
 ### 5.1 Total occurrences and represented years
 
@@ -5263,10 +5265,10 @@ Each year cell is **MCQ occurrences / written subpart occurrences**. A dash mean
 | T04 — Conditional event probability and chain rule | T04 | 11 | 9 / 10 | 6: 2020, 2021, 2022, 2023, 2024, 2025 | 5: 2020, 2021, 2022, 2023, 2024 |
 | T05 — Total probability and event-level Bayes | T05 | 1 | 12 / 22 | 1: 2021 | 5: 2020, 2021, 2022, 2023, 2024 |
 | T06 — Independent events versus disjoint events | T06 | 20 | 8 / 9 | 5: 2020, 2021, 2022, 2023, 2024 | 4: 2021, 2022, 2023, 2024 |
-| T07 — PMF/PDF/CDF, support and survival | T07 | 11 | 22 / 33 | 6: 2020, 2021, 2022, 2023, 2024, 2025 | 7: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
-| T08 — Joint, marginal, conditional laws and independence of variables | T08 | 14 | 12 / 22 | 6: 2021, 2022, 2023, 2024, 2025, 2026 | 7: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
-| T09 — Transformations of random variables | T09 | 5 | 11 / 19 | 4: 2021, 2024, 2025, 2026 | 5: 2020, 2022, 2024, 2025, 2026 |
-| T10 — Minima, maxima and order statistics | T10 | 2 | 4 / 4 | 1: 2023 | 3: 2020, 2022, 2025 |
+| T07 — PMF/PDF/CDF, support and survival | T07 | 2 | 9 / 13 | 1: 2023 | 4: 2020, 2023, 2024, 2025 |
+| T08 — Joint, marginal, conditional laws and independence of variables | T08 | 8 | 10 / 16 | 4: 2021, 2024, 2025, 2026 | 7: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
+| T09 — Transformations of random variables | T09 | 5 | 10 / 17 | 4: 2021, 2024, 2025, 2026 | 5: 2020, 2022, 2024, 2025, 2026 |
+| T10 — Minima, maxima and order statistics | T10 | 2 | 3 / 3 | 1: 2023 | 2: 2020, 2025 |
 | T11 — Expectation, functions, raw moments, linearity | T11 | 34 | 33 / 40 | 7: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 7: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 | T12 — Variance, standard deviation, Chebyshev | T12 | 62 | 27 / 37 | 7: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 7: 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 | T13 — Covariance and correlation | T13 | 9 | 1 / 1 | 5: 2020, 2022, 2024, 2025, 2026 | 1: 2025 |
@@ -5315,10 +5317,10 @@ Each numeric pair is MCQs / written subparts for that calendar-year bucket. Pare
 | T04 — Conditional event probability and chain rule | 1 / 1 | 2 / 3 | 1 / 1 | 5 / 2 | 1 / 3 | 1 / 0 | — |
 | T05 — Total probability and event-level Bayes | 0 / 1 | 1 / 2 | 0 / 4 | 0 / 8 | 0 / 7 | — | — |
 | T06 — Independent events versus disjoint events | 4 / 0 | 4 / 2 | 4 / 3 | 6 / 2 | 2 / 2 | — | — |
-| T07 — PMF/PDF/CDF, support and survival | 2 / 4 | 1 / 2 | 2 / 1 | 2 / 5 | 3 / 5 | 1 / 13 | 0 / 3 |
-| T08 — Joint, marginal, conditional laws and independence of variables | 0 / 7 | 2 / 4 | 2 / 4 | 2 / 1 | 4 / 1 | 2 / 2 | 2 / 3 |
-| T09 — Transformations of random variables | 0 / 2 | 1 / 0 | 0 / 3 | — | 2 / 1 | 1 / 9 | 1 / 4 |
-| T10 — Minima, maxima and order statistics | 0 / 1 | — | 0 / 1 | 2 / 0 | — | 0 / 2 | — |
+| T07 — PMF/PDF/CDF, support and survival | 0 / 1 | — | — | 2 / 2 | 0 / 4 | 0 / 6 | — |
+| T08 — Joint, marginal, conditional laws and independence of variables | 0 / 4 | 1 / 1 | 0 / 3 | 0 / 1 | 4 / 2 | 2 / 2 | 1 / 3 |
+| T09 — Transformations of random variables | 0 / 1 | 1 / 0 | 0 / 2 | — | 2 / 1 | 1 / 9 | 1 / 4 |
+| T10 — Minima, maxima and order statistics | 0 / 1 | — | — | 2 / 0 | — | 0 / 2 | — |
 | T11 — Expectation, functions, raw moments, linearity | 3 / 7 | 5 / 2 | 2 / 9 | 4 / 5 | 5 / 3 | 11 / 11 | 4 / 3 |
 | T12 — Variance, standard deviation, Chebyshev | 5 / 8 | 12 / 2 | 11 / 7 | 16 / 3 | 10 / 4 | 6 / 9 | 2 / 4 |
 | T13 — Covariance and correlation | 1 / 0 | — | 4 / 0 | — | 1 / 0 | 1 / 1 | 2 / 0 |
@@ -5343,15 +5345,16 @@ This ordering describes recurrence in the supplied files; it is not a prediction
 | S11 — Hypothesis testing, rejection regions, type I/II errors | **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 15 / 6 | 23 / 33 / 7 |
 | T15 — Bernoulli/binomial distributions | **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 17 / 7 | 34 / 47 / 7 |
 | S04 — Likelihood, log-likelihood and maximum likelihood estimation | **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 13 / 7 | 26 / 35 / 7 |
-| T07 — PMF/PDF/CDF, support and survival | **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 11 / 6 | 22 / 33 / 7 |
 | S06 — Estimator bias, unbiasedness, MSE and efficiency | **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 16 / 6 | 13 / 22 / 7 |
 | S08 — Normal-mean confidence intervals and Student-t sampling | **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 11 / 6 | 15 / 36 / 6 |
-| T08 — Joint, marginal, conditional laws and independence of variables | **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 14 / 6 | 12 / 22 / 7 |
+| T08 — Joint, marginal, conditional laws and independence of variables | **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 8 / 4 | 10 / 16 / 7 |
 | E04 — Exponential family moments and memorylessness | **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026 | 12 / 6 | 12 / 36 / 5 |
 | T04 — Conditional event probability and chain rule | **6 years**: 2020, 2021, 2022, 2023, 2024, 2025 | 11 / 6 | 9 / 10 / 5 |
 | T05 — Total probability and event-level Bayes | **5 years**: 2020, 2021, 2022, 2023, 2024 | 1 / 1 | 12 / 22 / 5 |
 | T02 — Event algebra, probability rules, unions/complements | **5 years**: 2020, 2021, 2022, 2023, 2024 | 17 / 5 | 1 / 1 / 1 |
 | T06 — Independent events versus disjoint events | **5 years**: 2020, 2021, 2022, 2023, 2024 | 20 / 5 | 8 / 9 / 4 |
+| T07 — PMF/PDF/CDF, support and survival | **4 years**: 2020, 2023, 2024, 2025 | 2 / 1 | 9 / 13 / 4 |
+
 
 
 ## 6. Every occurrence behind the counts
@@ -5430,7 +5433,7 @@ Study: [M10 pp.22,25–26](<../Bibbona/empty%20slides/MMCS10.pdf>) gives the gam
 
 Expanded guide: **T07/T09: local density-construction extension**. Coverage: **Lecture**. **0 MCQs**; 0 sessions; **0 years** — no catalogue occurrence. **1 exercise / 1 subpart**; 1 session; **1 year**: 2025.
 
-Study: [M4 pp.10–16](<../Bibbona/empty%20slides/MMCS4.pdf>); [M6 pp.4–10](<../Bibbona/empty%20slides/MMCS6.pdf>).
+Study: [M4 pp.11–16](<../Bibbona/empty%20slides/MMCS4.pdf>) — PDF normalization, CDF integration and constructing a density.
 
 | Represented year | MCQ occurrences and sources | Written exercises / subparts and sources |
 | --- | --- | --- |
@@ -5761,63 +5764,63 @@ Study: [M3 pp.15–16,19,21](<../Bibbona/empty%20slides/MMCS3.pdf>).
 
 ### T07 — PMF/PDF/CDF, support and survival
 
-Expanded guide: **T07**. Coverage: **Lecture**. **11 MCQs**; 9 sessions; **6 years**: 2020, 2021, 2022, 2023, 2024, 2025. **22 exercises / 33 subparts**; 15 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+Expanded guide: **T07**. Coverage: **Lecture**. **2 MCQs**; 1 session; **1 year**: 2023. **9 exercises / 13 subparts**; 7 sessions; **4 years**: 2020, 2023, 2024, 2025.
 
 Study: [M4 pp.4–16](<../Bibbona/empty%20slides/MMCS4.pdf>).
 
 | Represented year | MCQ occurrences and sources | Written exercises / subparts and sources |
 | --- | --- | --- |
-| 2020 | 2 MCQs: [D001 Q1.3 p.1](<quizes/2020/20200203/01%20Quiz%20part%20I.pdf>); [D008 Q1 p.1](<quizes/2020/20200701/portale%20quiz%2001%2002.pdf>) | 4 exercises / 4 subparts: [D002 E1(a) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>); [D003 E2(a) p.1](<exercises/2020/20200217/02%20Exercises%20part%20I.pdf>); [D005 E2(b) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>); [D006 E1(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%20I.pdf>) |
-| 2021 | 1 MCQ: [D040 Q4 p.1](<quizes/2021/20210915/part2%20-%20quizzes%20and%20exercises%20-%20sols.pdf>) | 2 exercises / 2 subparts: [D023 E1(c) p.1](<exercises/2021/20210223/Exam%20SMDS%202%20-%20Ex1a%20sol.pdf>); [D031 E2(1) p.1](<pdf_links/D031_2021-06-30.pdf>) |
-| 2022 | 2 MCQs: [D043 Q1.3 p.1](<quizes/2022/20220131/20220131%20quiz%20sol%20version%20a.pdf>); [D045 Q1 p.1](<quizes/2022/20220131/20220131part%202.pdf>) | 1 exercise / 1 subpart: [D056 E2(1) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) |
-| 2023 | 2 MCQs: [D070 QA1.3 p.1](<quizes/2022-2023/02%20Exam%20February%2010/20230210_A_B%20quiz%20probability.pdf>); [D070 QB1.3 p.2](<quizes/2022-2023/02%20Exam%20February%2010/20230210_A_B%20quiz%20probability.pdf>) | 4 exercises / 5 subparts: [D061 E2(2.b.i) p.1](<exercises/2022-2023/01%20Exam%20January%2024th/Prob%20-%20exercises%20A.pdf>); [D062 E2(2.b.i) p.1](<exercises/2022-2023/01%20Exam%20January%2024th/Prob%20-%20exercises%20B.pdf>); [D079 E1(a) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>); [D079 E2(a) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>); [D079 E2(c) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>) |
-| 2024 | 3 MCQs: [D086 Q1.4 p.1](<quizes/2023-2024/01%20-%20January/Quiz%20Fontana%20-%20%20Solution.pdf>); [D092 Q1.4 p.1](<quizes/2023-2024/02-%20February/Quiz%20-%20Fontana.pdf>); [D098 QA1.4 p.1](<quizes/2023-2024/03%20-%20June/Quiz%20-%20Fontana.pdf>) | 4 exercises / 5 subparts: [D084 E1(1) p.1](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>); [D084 E2(1) p.2](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>); [D084 E2(2.a) p.2](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>); [D096 E1(2.i) p.1](<exercises/2023-2024/03%20-%20June/Exercises%20-%20Fontana.pdf>); [D102 E1(1) p.1](<exercises/2023-2024/04%20-%20september/Exiercise%20Mastrantonio.pdf>) |
-| 2025 | 1 MCQ: [D123 Q2 p.1](<quizes/2025/probability/250901_quiz.pdf>) | 5 exercises / 13 subparts: [D119 E2(1) p.1](<exercises/2025/probability/250121_part2_B.pdf>); [D119 E2(3) p.1](<exercises/2025/probability/250121_part2_B.pdf>); [D119 E2(4) p.1](<exercises/2025/probability/250121_part2_B.pdf>); [D119 E2(5) p.1](<exercises/2025/probability/250121_part2_B.pdf>); [D121 E1(1) p.1](<exercises/2025/probability/250207_part2.pdf>); [D121 E1(2) p.1](<exercises/2025/probability/250207_part2.pdf>); [D121 E1(5) p.1](<exercises/2025/probability/250207_part2.pdf>); [D121 E2(1) p.1](<exercises/2025/probability/250207_part2.pdf>); [D121 E2(3) p.1](<exercises/2025/probability/250207_part2.pdf>); [D122 E1(1) p.1](<exercises/2025/probability/250207_part2_sol.pdf>); [D122 E1(2) p.1](<exercises/2025/probability/250207_part2_sol.pdf>); [D122 E1(5) p.1](<exercises/2025/probability/250207_part2_sol.pdf>); [D124 E2(1) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) |
-| 2026 | 0 MCQs: None | 2 exercises / 3 subparts: [D125 E1(3) p.1](<exercises/2026/probability/260915_part2.pdf>); [D125 E1(8) p.1](<exercises/2026/probability/260915_part2.pdf>); [D125 E2(3) p.1](<exercises/2026/probability/260915_part2.pdf>) |
+| 2020 | 0 MCQs: None | 1 exercise / 1 subpart: [D006 E1(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%20I.pdf>) |
+| 2023 | 2 MCQs: [D070 QA1.3 p.1](<quizes/2022-2023/02%20Exam%20February%2010/20230210_A_B%20quiz%20probability.pdf>); [D070 QB1.3 p.2](<quizes/2022-2023/02%20Exam%20February%2010/20230210_A_B%20quiz%20probability.pdf>) | 1 exercise / 2 subparts: [D079 E2(a) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>); [D079 E2(c) p.1](<exercises/2022-2023/04%20Exam%20September%2004/20230904%20solutions.pdf>) |
+| 2024 | 0 MCQs: None | 4 exercises / 4 subparts: [D084 E1(1) p.1](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>); [D084 E2(1) p.2](<exercises/2023-2024/01%20-%20January/Exercises%20-%20Fontana.pdf>); [D096 E1(2.i) p.1](<exercises/2023-2024/03%20-%20June/Exercises%20-%20Fontana.pdf>); [D102 E1(1) p.1](<exercises/2023-2024/04%20-%20september/Exiercise%20Mastrantonio.pdf>) |
+| 2025 | 0 MCQs: None | 3 exercises / 6 subparts: [D119 E2(1) p.1](<exercises/2025/probability/250121_part2_B.pdf>); [D119 E2(5) p.1](<exercises/2025/probability/250121_part2_B.pdf>); [D121 E1(1) p.1](<exercises/2025/probability/250207_part2.pdf>); [D121 E1(2) p.1](<exercises/2025/probability/250207_part2.pdf>); [D122 E1(1) p.1](<exercises/2025/probability/250207_part2_sol.pdf>); [D122 E1(2) p.1](<exercises/2025/probability/250207_part2_sol.pdf>) |
+
 
 ### T08 — Joint, marginal, conditional laws and independence of variables
 
-Expanded guide: **T08**. Coverage: **Lecture**. **14 MCQs**; 12 sessions; **6 years**: 2021, 2022, 2023, 2024, 2025, 2026. **12 exercises / 22 subparts**; 10 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+Expanded guide: **T08**. Coverage: **Lecture**. **8 MCQs**; 8 sessions; **4 years**: 2021, 2024, 2025, 2026. **10 exercises / 16 subparts**; 9 sessions; **7 years**: 2020, 2021, 2022, 2023, 2024, 2025, 2026.
 
 Study: [M5 pp.3–14](<../Bibbona/empty%20slides/MMCS5.pdf>).
 
 | Represented year | MCQ occurrences and sources | Written exercises / subparts and sources |
 | --- | --- | --- |
-| 2020 | 0 MCQs: None | 2 exercises / 7 subparts: [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>); [D005 E2(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>); [D005 E2(b) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>); [D005 E2(c) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>); [D005 E2(d) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>); [D005 E2(e) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>); [D005 E2(f) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) |
-| 2021 | 2 MCQs: [D032 Q3 p.3](<quizes/2021/20210630/20210630%20sol%20quiz1234.pdf>); [D040 Q2 p.1](<quizes/2021/20210915/part2%20-%20quizzes%20and%20exercises%20-%20sols.pdf>) | 3 exercises / 4 subparts: [D030 Ea1(a) p.3](<exercises/2021/20210223/sol%20Exam%20SMDS%202%20%20-%20part%20II.pdf>); [D030 Eb1(a) p.3](<exercises/2021/20210223/sol%20Exam%20SMDS%202%20%20-%20part%20II.pdf>); [D039 E2(a) p.1](<exercises/2021/20210915/part1%20es2%20set21%20sols.pdf>); [D039 E2(b) p.1](<exercises/2021/20210915/part1%20es2%20set21%20sols.pdf>) |
-| 2022 | 2 MCQs: [D052 Q1 p.1](<quizes/2022/20220617/part%202%20ver%20A.pdf>); [D058 Q2 p.1](<quizes/2022/20220912/text%20exam%20part%202.pdf>) | 2 exercises / 4 subparts: [D049 E2(a) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>); [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>); [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>); [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) |
-| 2023 | 2 MCQs: [D065 Q1 p.1](<quizes/2022-2023/01%20Exam%20January%2024th/Statistics%20-%20version%20A.pdf>); [D066 Q1 p.1](<quizes/2022-2023/01%20Exam%20January%2024th/Statistics%20-%20version%20B.pdf>) | 1 exercise / 1 subpart: [D074 E2(c) p.1](<exercises/2022-2023/03%20Exam%20June%2015/20230615%20sol.pdf>) |
-| 2024 | 4 MCQs: [D086 Q1.2 p.1](<quizes/2023-2024/01%20-%20January/Quiz%20Fontana%20-%20%20Solution.pdf>); [D092 Q1.2 p.1](<quizes/2023-2024/02-%20February/Quiz%20-%20Fontana.pdf>); [D098 QA1.2 p.1](<quizes/2023-2024/03%20-%20June/Quiz%20-%20Fontana.pdf>); [D104 Q1.2 p.1](<quizes/2023-2024/04%20-%20september/Quiz%20Fontana.pdf>) | 1 exercise / 1 subpart: [D090 E1(1) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>) |
+| 2020 | 0 MCQs: None | 2 exercises / 4 subparts: [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>); [D005 E2(a) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>); [D005 E2(b) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>); [D005 E2(c) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) |
+| 2021 | 1 MCQ: [D032 Q3 p.3](<quizes/2021/20210630/20210630%20sol%20quiz1234.pdf>) | 1 exercise / 1 subpart: [D039 E2(a) p.1](<exercises/2021/20210915/part1%20es2%20set21%20sols.pdf>) |
+| 2022 | 0 MCQs: None | 2 exercises / 3 subparts: [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>); [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>); [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) |
+| 2023 | 0 MCQs: None | 1 exercise / 1 subpart: [D074 E2(c) p.1](<exercises/2022-2023/03%20Exam%20June%2015/20230615%20sol.pdf>) |
+| 2024 | 4 MCQs: [D086 Q1.2 p.1](<quizes/2023-2024/01%20-%20January/Quiz%20Fontana%20-%20%20Solution.pdf>); [D092 Q1.2 p.1](<quizes/2023-2024/02-%20February/Quiz%20-%20Fontana.pdf>); [D098 QA1.2 p.1](<quizes/2023-2024/03%20-%20June/Quiz%20-%20Fontana.pdf>); [D104 Q1.2 p.1](<quizes/2023-2024/04%20-%20september/Quiz%20Fontana.pdf>) | 1 exercise / 2 subparts: [D090 E1(1) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>); [D090 E1(2) p.1](<exercises/2023-2024/02-%20February/Exercises%20-%20Fontana.pdf>) |
 | 2025 | 2 MCQs: [D120 Q4 p.1](<quizes/2025/probability/250121_quiz_B.pdf>); [D123 Q3 p.1](<quizes/2025/probability/250901_quiz.pdf>) | 1 exercise / 2 subparts: [D124 E1(5) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>); [D124 E1(6.bonus) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) |
-| 2026 | 2 MCQs: [D126 Q2 p.1](<quizes/2026/probability/260915_quiz.pdf>); [D126 Q3 p.1](<quizes/2026/probability/260915_quiz.pdf>) | 2 exercises / 3 subparts: [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>); [D125 E1(7) p.1](<exercises/2026/probability/260915_part2.pdf>); [D125 E2(4) p.1](<exercises/2026/probability/260915_part2.pdf>) |
+| 2026 | 1 MCQ: [D126 Q2 p.1](<quizes/2026/probability/260915_quiz.pdf>) | 2 exercises / 3 subparts: [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>); [D125 E1(7) p.1](<exercises/2026/probability/260915_part2.pdf>); [D125 E2(4) p.1](<exercises/2026/probability/260915_part2.pdf>) |
+
 
 ### T09 — Transformations of random variables
 
-Expanded guide: **T09**. Coverage: **Lecture**. **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026. **11 exercises / 19 subparts**; 9 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026.
+Expanded guide: **T09**. Coverage: **Lecture**. **5 MCQs**; 5 sessions; **4 years**: 2021, 2024, 2025, 2026. **10 exercises / 17 subparts**; 8 sessions; **5 years**: 2020, 2022, 2024, 2025, 2026.
 
 Study: [M6 pp.2–10](<../Bibbona/empty%20slides/MMCS6.pdf>); [M10 pp.16–17](<../Bibbona/empty%20slides/MMCS10.pdf>).
 
 | Represented year | MCQ occurrences and sources | Written exercises / subparts and sources |
 | --- | --- | --- |
-| 2020 | 0 MCQs: None | 2 exercises / 2 subparts: [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>); [D005 E2(e) p.1](<exercises/2020/20200701/Part%20I%20Exercise%202.pdf>) |
+| 2020 | 0 MCQs: None | 1 exercise / 1 subpart: [D002 E1(b) p.1](<exercises/2020/20200203/02%20Exercises%20part%20I.pdf>) |
 | 2021 | 1 MCQ: [D032 Q4 p.4](<quizes/2021/20210630/20210630%20sol%20quiz1234.pdf>) | 0 exercises / 0 subparts: None |
-| 2022 | 0 MCQs: None | 2 exercises / 3 subparts: [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>); [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>); [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) |
+| 2022 | 0 MCQs: None | 2 exercises / 2 subparts: [D049 E2(c) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>); [D056 E2(2) p.2](<exercises/2022/20220912/solutions%20part%201.pdf>) |
 | 2024 | 2 MCQs: [D087 Q4 p.1](<quizes/2023-2024/01%20-%20January/Quiz%20Mastrantonio%20-%20%20Solution.pdf>); [D105 Q4 p.1](<quizes/2023-2024/04%20-%20september/Quiz%20Mastrantonio.pdf>) | 1 exercise / 1 subpart: [D097 E1(4) p.1](<exercises/2023-2024/03%20-%20June/Exercises_-_Mastrantonio.pdf>) |
 | 2025 | 1 MCQ: [D108 Q4 p.1](<quizes/2024-2025/01%20January/quiz.pdf>) | 4 exercises / 9 subparts: [D119 E2(4) p.1](<exercises/2025/probability/250121_part2_B.pdf>); [D121 E1(5) p.1](<exercises/2025/probability/250207_part2.pdf>); [D121 E1(6) p.1](<exercises/2025/probability/250207_part2.pdf>); [D121 E1(7) p.1](<exercises/2025/probability/250207_part2.pdf>); [D122 E1(5) p.1](<exercises/2025/probability/250207_part2_sol.pdf>); [D122 E1(6) p.1](<exercises/2025/probability/250207_part2_sol.pdf>); [D122 E1(7) p.1](<exercises/2025/probability/250207_part2_sol.pdf>); [D124 E1(5) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>); [D124 E1(6.bonus) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) |
 | 2026 | 1 MCQ: [D126 Q1 p.1](<quizes/2026/probability/260915_quiz.pdf>) | 2 exercises / 4 subparts: [D125 E1(3) p.1](<exercises/2026/probability/260915_part2.pdf>); [D125 E1(6) p.1](<exercises/2026/probability/260915_part2.pdf>); [D125 E1(8) p.1](<exercises/2026/probability/260915_part2.pdf>); [D125 E2(3) p.1](<exercises/2026/probability/260915_part2.pdf>) |
 
+
 ### T10 — Minima, maxima and order statistics
 
-Expanded guide: **T10**. Coverage: **Lecture**. **2 MCQs**; 1 session; **1 year**: 2023. **4 exercises / 4 subparts**; 4 sessions; **3 years**: 2020, 2022, 2025.
+Expanded guide: **T10**. Coverage: **Lecture**. **2 MCQs**; 1 session; **1 year**: 2023. **3 exercises / 3 subparts**; 3 sessions; **2 years**: 2020, 2025.
 
 Study: [M7 pp.2–4](<../Bibbona/empty%20slides/MMCS7.pdf>); [SS pp.16–17](<../Mastrantonio/slides/Sample%20statistics.pdf>).
 
 | Represented year | MCQ occurrences and sources | Written exercises / subparts and sources |
 | --- | --- | --- |
 | 2020 | 0 MCQs: None | 1 exercise / 1 subpart: [D003 E1(a) p.1](<exercises/2020/20200217/02%20Exercises%20part%20I.pdf>) |
-| 2022 | 0 MCQs: None | 1 exercise / 1 subpart: [D049 E2(b) p.1](<exercises/2022/20220221/20220221%20version%20A%20solutions.pdf>) |
 | 2023 | 2 MCQs: [D069 Q2 p.1](<quizes/2022-2023/02%20Exam%20February%2010/20230210_A%20quiz%20and%20ex%20statistics.pdf>); [D072 Q2 p.1](<quizes/2022-2023/02%20Exam%20February%2010/20230210_B%20quiz%20and%20ex%20statistics.pdf>) | 0 exercises / 0 subparts: None |
 | 2025 | 0 MCQs: None | 2 exercises / 2 subparts: [D121 E2(4) p.1](<exercises/2025/probability/250207_part2.pdf>); [D124 E1(2) p.1](<exercises/2025/probability/25_estiva_part2%20copia.pdf>) |
+
 
 ### T11 — Expectation, functions, raw moments, linearity
 
@@ -6030,7 +6033,7 @@ These are study companions, not additional exam sittings or duplicated lecture c
 
 ## 9. Checks and interpretation limits
 
-All 192 MCQs and 337 written subparts enter the combined data exactly once before topic expansion. Every topic total is recomputed from unique source IDs; written parent totals are deduplicated separately. Session and year totals are set counts, so versions and companion files cannot add extra years. Year-column sums equal raw topic-occurrence totals. All links and physical page ranges are checked against the current files. Original guide hashes are checked unchanged. The PDF uses repeated table headers and numbered pages.
+All 192 MCQs and 337 written subparts enter the combined data exactly once before topic expansion. Every topic total is recomputed from unique source IDs; written parent totals are deduplicated separately. Session and year totals are set counts, so versions and companion files cannot add extra years. Year-column sums equal raw topic-occurrence totals. All links and physical page ranges are checked against the current files. All source PDFs are preserved; prior guide versions are backed up. The PDF uses repeated table headers and numbered pages.
 
 The index reuses the established source classifications, plus two explicitly recorded maximum/order-statistic tags. Broad legacy topic codes cannot supply a separate reliable frequency for every narrower slide subtheme: S06, for example, combines bias, MSE and efficiency. The full curriculum lists prevent untagged subthemes from disappearing, while the frequency tables avoid inventing finer question counts. Shared recap/prerequisite lectures are identified, and missing/partial theory stays in section 4.
 

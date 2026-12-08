@@ -1,0 +1,15 @@
+192 MCQs +337 written subparts =529 distinct audit rows.
+100 parent exercise occurrences preserved.
+M4: 2 MCQs;13 subparts /9 parents. M5: 8 MCQs;16 subparts /10 parents.
+M1/M2/M3 written memberships unchanged.
+All removed items have a retained lecture or gap destination.
+All CSV/year/session tables reconciled.
+Repeat evidence and source/companion inventories unchanged.
+245 local links validated; no PDF fragments or uppercase targets reintroduced.
+
+PDF checks:
+Exercise_Topics_and_Repeated_Questions: 96 pages; all 337 expected written IDs and 0 expected MCQ IDs present; 30410 text boxes within page bounds; no replacement characters; all pages numbered.
+Lecture_Exam_Topics_and_Year_Frequency: 198 pages; all 337 expected written IDs and 192 expected MCQ IDs present; 73441 text boxes within page bounds; no replacement characters; all pages numbered.
+Quiz_Topics_and_Repeated_Questions: 64 pages; all 0 expected written IDs and 192 expected MCQ IDs present; 19264 text boxes within page bounds; no replacement characters; all pages numbered.
+M4_Questions_Source_Check: 6 pages; all 33 expected written IDs and 11 expected MCQ IDs present; 2193 text boxes within page bounds; no replacement characters; all pages numbered.
+M5_Questions_Source_Check: 9 pages; all 23 expected written IDs and 14 expected MCQ IDs present; 3026 text boxes within page bounds; no replacement characters; all pages numbered.

@@ -1,0 +1,42 @@
+{
+  "updated": [
+    "Exercise_Topics_and_Repeated_Questions.md",
+    "Lecture_Exam_Topics_and_Year_Frequency.md",
+    "Quiz_Topics_and_Repeated_Questions.md",
+    "Exercise_Yearly_Counts_and_Lecture_Patterns.md",
+    "MCQ_Yearly_Counts_and_Lecture_Patterns.md",
+    "Lecture_Exam_Topics_and_Year_Frequency.csv",
+    "Exercise_Topics_and_Repeated_Questions.pdf",
+    "Lecture_Exam_Topics_and_Year_Frequency.pdf",
+    "Quiz_Topics_and_Repeated_Questions.pdf"
+  ],
+  "added": [
+    "M4_Questions_Source_Check.md",
+    "M4_Questions_Source_Check.pdf",
+    "M5_Questions_Source_Check.md",
+    "M5_Questions_Source_Check.pdf",
+    "M4_M5_Question_Coverage_Audit.csv"
+  ],
+  "delivered_sha256": {
+    "Exercise_Topics_and_Repeated_Questions.md": "f91a83c58fb0f68deba0ef9ab6aa6912b1c52be9da7e2541dcedb5200f1b2578",
+    "Lecture_Exam_Topics_and_Year_Frequency.md": "da173b3b06383e47be6a484604c60f04a8e2297938ba3b1ae51592fe539a8ebf",
+    "Quiz_Topics_and_Repeated_Questions.md": "5c10558169a4fb08b705d54abc56150c883316acb12c4dcbe1c5d6c101a4de9f",
+    "Exercise_Yearly_Counts_and_Lecture_Patterns.md": "b7a28eb7edbd14ba00efa6900e24d9d573830fb4c43bb30ffbd7619fd7b2aa59",
+    "MCQ_Yearly_Counts_and_Lecture_Patterns.md": "758495d586e12e9304c120ab834d11c277932b224b8043bf190084bf86e18d8e",
+    "Lecture_Exam_Topics_and_Year_Frequency.csv": "87d93ae9271868a53d7c685aabda8aa1a1d8aa1a45d4f5bc44f25ad4a936b306",
+    "Exercise_Topics_and_Repeated_Questions.pdf": "041af693e2635a742e9be64d3df5051c0873555cbe41bf18dfd4aad7f5ad464e",
+    "Lecture_Exam_Topics_and_Year_Frequency.pdf": "e51d71d1b32a0ed3a21516e14efa0e4043ec0f099a9f5da1b113357426723eb5",
+    "Quiz_Topics_and_Repeated_Questions.pdf": "bfd9fd2c9f527a94ea7b91c07993a7cf2a321a09d8c7665dca9ed24140ba8afd",
+    "M4_Questions_Source_Check.md": "d9bc1d9bc44bdd1f75d930a934e9915893cff637a87eab6a987892afeb7fd754",
+    "M4_Questions_Source_Check.pdf": "6b27eacc429dccea8297a6dbe0f2cd97881254f797d68cb51d89754756a8002d",
+    "M5_Questions_Source_Check.md": "f8d0b0a3cd6e65ceca9bfa33aae5c989613c1a411a3b1d4219806e139336cc61",
+    "M5_Questions_Source_Check.pdf": "147264072010bf6daeb06cdd1259a644be209e2c3fb0b0e92deb95b2608d29d9",
+    "M4_M5_Question_Coverage_Audit.csv": "69c6ac61e9d774aeb7b38a245f326c0b89bc8e9fa46e4a384e0f67b00adc4c48"
+  },
+  "preserved_lecture_guides_sha256": {
+    "M3_Written_Questions_Source_Check.md": "2901cfc8ab3264d4ecaaade3d5f6b354eaef7b7614788529319557d285bec6a6",
+    "M2_Written_Questions_Source_Check.md": "3a2ab1a306ecccf539805f7dfcd86736bbdffdfead1bbddc668c9f7f55dbdee8",
+    "M1_Written_Questions_Source_Check.md": "bb8cc2f8d1c8b3bf1c0c1490d09719a12688100be6a96a13b4de7a1e44f6850f"
+  },
+  "source_pdf_count": 117
+}
